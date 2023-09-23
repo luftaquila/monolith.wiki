@@ -5,14 +5,18 @@ TMA-1 데이터로거 하드웨어를 제작하고, 펌웨어를 업로드하여
 # 1. PCB
 TMA-1을 제작하려면 먼저 기판이 있어야 합니다.
 
+TMA-1의 회로와 PCB는 KiCAD 7.0으로 설계되었습니다.
+
 PCBWay, JLCPCB 등 여러 업체에서 [PCB 거버 파일](https://github.com/luftaquila/monolith/blob/main/device/hardware/gerber/gerber.zip)을 업로드하고 온라인으로 PCB 샘플을 주문할 수 있습니다.
 
 * [PCBWay](https://www.pcbway.com/QuickOrderOnline.aspx) (최소 5장, $39.72)
 * [JLCPCB](https://jlcpcb.com/) (최소 5장, $11.00)
 
-거버 파일을 업로드하면 자동으로 크기를 계산해 견적을 내 줍니다. 기본 설정은 건드릴 필요 없이 PCB 색상만 골라서 주문하면 됩니다.
+거버 압축 파일을 업로드하면 자동으로 크기를 계산해 견적을 내 줍니다.
 
-회로와 PCB는 KiCAD 7.0으로 설계되었습니다. 직접 기판을 수정해 사용하고 싶다면 [device/hardware](https://github.com/luftaquila/monolith/tree/main/device/hardware) 에서 설계 파일을 다운받을 수 있습니다.
+설정은 건드릴 필요 없이 기본 설정 그대로, PCB 색상만 골라서 주문하면 됩니다.
+
+직접 기판을 수정해 사용하고 싶다면 [device/hardware](https://github.com/luftaquila/monolith/tree/main/device/hardware) 에서 설계 파일을 다운받을 수 있습니다.
 
 ## 1.1 기판 둘러보기
 
