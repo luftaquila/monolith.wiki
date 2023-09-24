@@ -51,7 +51,7 @@ TMA-1을 구성하는 필수 부품 목록입니다.
 |부품명|번호|수량|가격 및 구매처|비고|
 |:---:|:-:|:-:|:----|:-----:|
 |STM32F407VET6 개발보드|U1|1개|[디바이스마트](https://www.devicemart.co.kr/goods/view?no=1326905) (₩40,700)<br>[Aliexpress 1](https://ko.aliexpress.com/item/1005002761029797.html?gatewayAdapt=glo2kor) (₩18,000)<br>[Aliexpress 2](https://ko.aliexpress.com/item/4000311704641.html?gatewayAdapt=glo2kor) (₩16,500)|Aliexpress 2번은 신규 가입 할인 시 ₩11,300<br>국내와 해외 가격차가 2배가 넘으니 해외에서 미리 사 둡시다.|
-|2열 80핀 핀헤더 소켓|U1|2개|[엘레파츠](https://www.eleparts.co.kr/goods/view?no=8957) (₩2,800)|STM32 개발보드를 PCB에 꽂는 데 필요합니다.<br>실제로는 2*24핀만 필요하니 잘라서 사용하세요|
+|2열 80핀 핀헤더 소켓|U1|2개|[엘레파츠](https://www.eleparts.co.kr/goods/view?no=8948) (₩950)|STM32 개발보드를 PCB에 꽂는 데 필요합니다.<br>실제로는 2*24핀만 필요하니 잘라서 사용하세요|
 |MP1584EN 3.3V DC-DC 컨버터|U3|1개|[엘레파츠](https://www.eleparts.co.kr/goods/view?no=4105031) (₩4,200)<br>[디바이스마트](https://www.devicemart.co.kr/goods/view?no=1321132) (₩2,200)<br>[알파마이크로](https://smartstore.naver.com/misoparts/products/5356716694) (₩580)<br>[Aliexpress](https://ko.aliexpress.com/item/1005003880292594.html?gatewayAdapt=glo2kor) (₩700)|디바이스마트와 알파마이크로 제품은 3.3V 고정이 아닌 가변 타입입니다.<br>가변저항 돌리면서 멀티미터로 3.3V 맞춰 놓고 사용하면 됩니다.|
 |MOLEX 5569-24A Main I/O 커넥터|J1|1개|[디바이스마트](https://www.devicemart.co.kr/goods/view?no=26951) (₩1,500)|[5566-24A](https://www.devicemart.co.kr/goods/view?no=358)를 사용해도 됩니다.|
 |5mm LED|D1-D6|6개|아무데서 아무거나|색깔은 취향에 맞게 골라 저항값만 맞춰 사용하면 됩니다.<br>개인적으로 [확산형 5mm 고휘도 LED](https://www.eleparts.co.kr/goods/brand?brand_code=3195)를 좋아합니다.|
