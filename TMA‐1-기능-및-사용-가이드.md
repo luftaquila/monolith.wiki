@@ -30,7 +30,7 @@
 |GND|DIN1|DIN3|DIN5|DIN7|AIN1|AIN3|PIN1|PIN3|LOG_RX|SCL|CAN_L|
 
 
-## 2-2. UART DEBUG 출력 커넥터(J2)
+## 2-2. UART DEBUG 커넥터(J2)
 * Model: 2.54mm Pin Header
 
 <img src='https://github.com/luftaquila/monolith/assets/17094868/4330e2b7-a4c7-4dcc-913e-9efba5c6c1c0' width='400px'>
