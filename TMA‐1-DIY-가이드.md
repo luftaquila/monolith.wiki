@@ -56,7 +56,7 @@ TMA-1 기판에 사용되는 부품 목록입니다.
 |PCB|JLCPCB|$11.00|$13.43 (DHL Express Economy)<br>$6.98 (E-express)|$18 (약 ₩24,000)|[JLCPCB](https://jlcpcb.com/)|
 |STM32F407 개발보드|Aliexpress|₩16,500|₩0|₩16,500|[Aliexpress](https://ko.aliexpress.com/item/4000311704641.html?gatewayAdapt=glo2kor)|
 |여러 부품|엘레파츠|₩25,000|₩2,700|₩27,700|[엘레파츠 BOM 리스트](https://www.eleparts.co.kr/bom/share?pj_seq=E3L8J7VG6&hseq=XYUE4BI3)|
-|여러 부품|디바이스마트|₩14,740|₩2,700|₩17,440|[가속도 센서 1개](https://www.devicemart.co.kr/goods/view?no=1279459)<br>[GPS 안테나 1개](https://www.devicemart.co.kr/goods/view?no=26951)<br>[Main I/O 커넥터 1개](https://www.devicemart.co.kr/goods/view?no=26951)<br>[Main I/O 커넥터 플러그 1개(https://www.devicemart.co.kr/goods/view?no=22713)<br>[Main I/O 커넥터 터미널 30개](https://www.devicemart.co.kr/goods/view?no=3938)|
+|여러 부품|디바이스마트|₩14,740|₩2,700|₩17,440|[가속도 센서 1개](https://www.devicemart.co.kr/goods/view?no=1279459)<br>[GPS 안테나 1개](https://www.devicemart.co.kr/goods/view?no=26951)<br>[Main I/O 커넥터 1개](https://www.devicemart.co.kr/goods/view?no=26951)<br>[Main I/O 커넥터 플러그 1개](https://www.devicemart.co.kr/goods/view?no=22713)<br>[Main I/O 커넥터 터미널 30개](https://www.devicemart.co.kr/goods/view?no=3938)|
 |여러 부품|알파마이크로|₩5,460|₩3,000|₩8,460|[DC-DC 컨버터](https://smartstore.naver.com/misoparts/products/5356716694), [CAN 트랜시버](https://smartstore.naver.com/misoparts/products/5262031124), [GPS 모듈](https://smartstore.naver.com/misoparts/products/5533550162)|
 
 
