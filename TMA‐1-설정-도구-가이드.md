@@ -17,7 +17,7 @@ TMA-1 설정 도구는 파이썬으로 작성되어 있습니다.
 # 2. Options
 [TMA‐1 기능 및 사용 가이드](https://github.com/luftaquila/monolith/wiki/TMA%E2%80%901-%EA%B8%B0%EB%8A%A5-%EB%B0%8F-%EC%82%AC%EC%9A%A9-%EA%B0%80%EC%9D%B4%EB%93%9C)를 참고하여 사용할 기능을 활성화합니다.
 
-![image](https://github.com/luftaquila/monolith/assets/17094868/777abf48-260e-419d-ae2a-219d4cdcddc9)
+<img src='https://github.com/luftaquila/monolith/assets/17094868/777abf48-260e-419d-ae2a-219d4cdcddc9' width='700px'>
 
 ## 2-1. Datalogging
 ### 2-1-1. Output
