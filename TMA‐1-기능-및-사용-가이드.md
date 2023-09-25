@@ -1,13 +1,14 @@
 # 0. Specification
+## Electrical Characteristics
 |Parameter|Min|Typ|Max|Unit|
 |:--------|:-:|:-:|:-:|:--:|
 |전원 전압|4.5|12|28|V|
-|기판 가로 길이||143.8||mm|
-|마운팅 홀 가로 길이||131.6||mm|
-|기판 세로 길이||129.5||mm|
-|마운팅 홀 세로 길이||117.3||mm|
-|마운팅 홀 직경||3||mm|
-|마운팅 홀 패드 직경||6||mm|
+
+## Mechanical Characteristics
+![image](https://github.com/luftaquila/monolith/assets/17094868/0893c5a5-b3e7-49ed-b4df-6bdedbebff38)
+
+* 마운팅 홀 직경: 3mm
+* 마운팅 홀 패드 직경: 6mm
 
 # 1. 기능
 
