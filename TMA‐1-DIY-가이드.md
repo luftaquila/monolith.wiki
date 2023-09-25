@@ -77,7 +77,7 @@ TMA-1을 구성하는 필수 부품 목록입니다.
 |5mm LED|D1-D6|6개|아무데서 아무거나|색깔은 취향에 맞게 골라 저항값만 맞춰 사용하면 됩니다.<br>개인적으로 [확산형 5mm 고휘도 LED](https://www.eleparts.co.kr/goods/brand?brand_code=3195)를 좋아합니다.|
 |1/4W LED 전류제한 저항<br>100Ω|R1-R6|6개|아무데서 아무거나|D1-D6 LED 공급 전압은 3.3V입니다.<br>LED 색깔별 전압강하에 맞게 적절한 저항값을 선정합니다.<br>[LED 직렬 저항 계산기](https://www.digikey.kr/ko/resources/conversion-calculators/conversion-calculator-led-series-resistor) / 대충 100Ω 박으면 얼추 됩니다.|
 |1/4W 전원 전압 측정 저항<br>9.1kΩ, 1.3kΩ|R23, R24|총 2개|아무데서 아무거나|LV 전압을 측정하는 전압 분배 저항입니다.<br>1/8 전압 분배 회로로, 각각 9.1k, 1.3k 저항을 사용해야 합니다.<br>STM32가 3.3V MCU이므로, 최대 26.4V까지 측정할 수 있습니다.|
-|2.54mm 헤더 핀|J1|1개|[엘레파츠[(https://www.eleparts.co.kr/goods/view?no=4767) (₩150)|DEBUG 출력이 나오는 UART 헤더핀입니다.<br>3핀만 잘라서 쓰면 됩니다.|
+|2.54mm 헤더 핀|J1|1개|[엘레파츠](https://www.eleparts.co.kr/goods/view?no=4767) (₩150)|DEBUG 출력이 나오는 UART 헤더핀입니다.<br>3핀만 잘라서 쓰면 됩니다.|
 
 ## 2-2. TELEMETRY 영역 부품
 텔레메트리 실시간 무선 계측 기능을 사용하려면 장착해야 하는 부품 목록입니다.
