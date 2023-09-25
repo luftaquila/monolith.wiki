@@ -2,7 +2,7 @@
 ## Electrical Characteristics
 |Parameter|Min|Typ|Max|Unit|
 |:--------|:-:|:-:|:-:|:--:|
-|전원 전압|4.5|12|28|V|
+|Supply Voltage|4.5|12|28|V|
 
 ## Mechanical Characteristics
 ![image](https://github.com/luftaquila/monolith/assets/17094868/0893c5a5-b3e7-49ed-b4df-6bdedbebff38)
