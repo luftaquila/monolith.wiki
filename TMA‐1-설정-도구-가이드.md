@@ -17,6 +17,7 @@ TMA-1 설정 도구는 파이썬으로 작성되어 있습니다.
 # 2. Options
 [TMA‐1 기능 및 사용 가이드](https://github.com/luftaquila/monolith/wiki/TMA%E2%80%901-%EA%B8%B0%EB%8A%A5-%EB%B0%8F-%EC%82%AC%EC%9A%A9-%EA%B0%80%EC%9D%B4%EB%93%9C)를 참고하여 사용할 기능을 활성화합니다.
 
+![image](https://github.com/luftaquila/monolith/assets/17094868/777abf48-260e-419d-ae2a-219d4cdcddc9)
 
 ## 2-1. Datalogging
 ### 2-1-1. Output
@@ -29,6 +30,23 @@ LTX 핀을 이용하여 3.3V 115200bps UART로 로그를 출력합니다. 사용
 무선 실시간 모니터링 기능을 활성화합니다.
 
 ### 2-1-2. Sensors
-개별 기능을 활성화/비활성화합니다. 입력 전압과 CPU 온도 모니터링은 기본으로 활성화되어 있으며 비활성화할 수 없습니다.
+개별 기능의 활성화 여부를 설정합니다. 입력 전압과 CPU 온도 모니터링은 기본으로 활성화되어 있으며 비활성화할 수 없습니다.
+
+## 2-2. Debugging
+### Debug Mode
+TMA-1의 디버그 메시지를 DEBUG UART 포트로 출력합니다.
+
+활성화 시 데이터로깅 성능을 심각하게 저해하므로 작동 확인 시에만 사용해야 합니다.
+
+Debug Mode를 비활성화해도 DEBUG UART 포트를 통한 RTC 동기화 기능은 정상적으로 작동합니다.
+
+### Release Build
+빌드 시 릴리즈 옵션(`-O2`)으로 컴파일합니다. 비활성화 시 `-g -gdwarf-2` 옵션으로 빌드합니다.
+
+STLink를 사용하여 런타임 디버깅을 사용할 것이 아니라면 항상 활성화된 상태로 둡니다.
 
 # 3. Build & Flash
+`FLASH TMA-1` 버튼을 누르면 설정한 옵션으로 펌웨어를 빌드하고 장비에 업로드합니다.
+
+최초 1회 ARM GNU toolchain과 GNU make, OpenOCD를 다운로드합니다. 약 1GB를 다운로드하며, 다소 시간이 소요됩니다.
+
