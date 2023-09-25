@@ -13,11 +13,11 @@
 
 
 # 2. 커넥터
-## J1 Main I/O 커넥터
+## 2-1. J1 Main I/O 커넥터
 
-<img src='https://github.com/luftaquila/monolith/assets/17094868/3e62f3f1-1a9a-41de-8a18-ce63da74c93a' style='width: 200px'>
+<img src='https://github.com/luftaquila/monolith/assets/17094868/3e62f3f1-1a9a-41de-8a18-ce63da74c93a' width='400px'>
 
 
-## J2 I2C log output 커넥터
+## 2-2. J2 I2C log output 커넥터
 
-<img src='https://github.com/luftaquila/monolith/assets/17094868/5b52ead9-cdb5-4bb8-9a0d-7683b89c67ec' style='width: 200px'>
+<img src='https://github.com/luftaquila/monolith/assets/17094868/5b52ead9-cdb5-4bb8-9a0d-7683b89c67ec' width='400px'>
