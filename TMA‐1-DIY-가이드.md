@@ -54,6 +54,8 @@ TMA-1을 구성하는 필수 부품 목록입니다.
 |2열 80핀 핀헤더 소켓|U1|2개|[엘레파츠](https://www.eleparts.co.kr/goods/view?no=8948) (₩950)|STM32 개발보드를 PCB에 꽂는 데 필요합니다.<br>실제로는 2*24핀만 필요하니 잘라서 사용하세요|
 |MP1584EN 3.3V DC-DC 컨버터|U3|1개|[엘레파츠](https://www.eleparts.co.kr/goods/view?no=4105031) (₩4,200)<br>[디바이스마트](https://www.devicemart.co.kr/goods/view?no=1321132) (₩2,200)<br>[알파마이크로](https://smartstore.naver.com/misoparts/products/5356716694) (₩580)<br>[Aliexpress](https://ko.aliexpress.com/item/1005003880292594.html?gatewayAdapt=glo2kor) (₩700)|디바이스마트와 알파마이크로 제품은 3.3V 고정이 아닌 가변 타입입니다.<br>가변저항 돌리면서 멀티미터로 3.3V 맞춰 놓고 사용하면 됩니다.|
 |MOLEX 5569-24A Main I/O 커넥터|J1|1개|[디바이스마트](https://www.devicemart.co.kr/goods/view?no=26951) (₩1,500)|[5566-24A](https://www.devicemart.co.kr/goods/view?no=358)를 사용해도 됩니다.|
+|MOLEX 5557-24R Main I/O 커넥터 플러그||1개|[디바이스마트](https://www.devicemart.co.kr/goods/view?no=22713) (₩550)||
+|MOLEX 5557-24R Main I/O 커넥터 터미널||30개|[디바이스마트](https://www.devicemart.co.kr/goods/view?no=3938) (₩1,650)||
 |5mm LED|D1-D6|6개|아무데서 아무거나|색깔은 취향에 맞게 골라 저항값만 맞춰 사용하면 됩니다.<br>개인적으로 [확산형 5mm 고휘도 LED](https://www.eleparts.co.kr/goods/brand?brand_code=3195)를 좋아합니다.|
 |1/4W LED 전류제한 저항<br>100Ω|R1-R6|6개|아무데서 아무거나|D1-D6 LED 공급 전압은 3.3V입니다.<br>LED 색깔별 전압강하에 맞게 적절한 저항값을 선정합니다.<br>[LED 직렬 저항 계산기](https://www.digikey.kr/ko/resources/conversion-calculators/conversion-calculator-led-series-resistor) / 대충 100Ω 박으면 얼추 됩니다.|
 |1/4W 전원 전압 측정 저항<br>9.1kΩ, 1.3kΩ|R23, R24|총 2개|아무데서 아무거나|LV 전압을 측정하는 전압 분배 저항입니다.<br>1/8 전압 분배 회로로, 각각 9.1k, 1.3k 저항을 사용해야 합니다.<br>STM32가 3.3V MCU이므로, 최대 26.4V까지 측정할 수 있습니다.|
