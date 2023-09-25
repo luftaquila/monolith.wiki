@@ -23,7 +23,7 @@
 <br>
 <img src='https://github.com/luftaquila/monolith/assets/17094868/ef333354-bb7b-4050-aae2-bf8f45b6b79b' width='500px'>
 
-|VCC|DIN0|DIN2|DIN4|DIN6|AIN0|AIN2|PIN0|PIN2|DEBUG_TX|LOG_TX|CAN_H|
+|VIN|DIN0|DIN2|DIN4|DIN6|AIN0|AIN2|PIN0|PIN2|DEBUG_TX|LOG_TX|CAN_H|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |1|2|3|4|5|6|7|8|9|10|11|12|
 |13|14|15|16|17|18|19|20|21|22|23|24|
