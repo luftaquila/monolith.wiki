@@ -135,3 +135,6 @@ NEO-6M/7M GPS 위치 정보 모니터링 기능을 사용하려면 장착해야 
 |NEO-6M/7M GPS 모듈|U7|1개|[알파마이크로 NEO-6M](https://smartstore.naver.com/misoparts/products/5533550162) (₩3,500)<br>[디바이스마트 NEO-6M](https://www.devicemart.co.kr/goods/view?no=1321968) (₩5,000)<br>[디바이스마트 NEO-7M](https://www.devicemart.co.kr/goods/view?no=10895400) (₩13,000)|NEO-6M이나 NEO-7M이나 거의 차이가 없습니다.<br>둘 다 사용 가능합니다.<br>외장 안테나가 달린 모듈만 사용 가능합니다.<br>모듈에 안테나가 부착된 부품은 사용할 수 없습니다.<br>기본 제공되는 외장 안테나는 사용하지 않습니다.|
 |SMA to UMCC 케이블|-|1개|[엘레파츠](https://www.eleparts.co.kr/goods/view?no=3821400) (₩6,600)|NEO-7M 모듈의 기본 안테나 대신 외장 안테나를 사용하기 위한 케이블입니다.|
 |외장 GPS 안테나|-|1개|[디바이스마트](https://www.devicemart.co.kr/goods/view?no=14870400) (₩8,800)||
+
+# 3. 펌웨어 업로드
+하드웨어를 다 제작했다면 [TMA-1 설정 도구](https://github.com/luftaquila/monolith/wiki/TMA%E2%80%901-%EC%84%A4%EC%A0%95-%EB%8F%84%EA%B5%AC-%EA%B0%80%EC%9D%B4%EB%93%9C)를 통해 기능을 설정하고 펌웨어를 빌드하여 업로드합니다.
