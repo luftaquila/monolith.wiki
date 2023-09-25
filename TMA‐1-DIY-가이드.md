@@ -56,7 +56,7 @@ TMA-1 기판에 사용되는 부품 목록입니다.
 |STM32F407 개발보드|Aliexpress|₩16,500|₩0|₩16,500|[Aliexpress](https://ko.aliexpress.com/item/4000311704641.html?gatewayAdapt=glo2kor)|
 |여러 부품|엘레파츠|₩25,000|₩2,700|₩27,700|[엘레파츠 BOM 리스트](https://www.eleparts.co.kr/bom/share?pj_seq=E3L8J7VG6&hseq=XYUE4BI3)|
 |여러 부품|디바이스마트|₩14,740|₩2,700|₩17,440|[가속도 센서 1개](https://www.devicemart.co.kr/goods/view?no=1279459)<br>[GPS 안테나 1개](https://www.devicemart.co.kr/goods/view?no=14870400)<br>[메인 커넥터 1개](https://www.devicemart.co.kr/goods/view?no=26951)<br>[커넥터 플러그 1개](https://www.devicemart.co.kr/goods/view?no=22713)<br>[커넥터 터미널 30개](https://www.devicemart.co.kr/goods/view?no=3938)|
-|여러 부품|알파마이크로|₩5,460|₩3,000|₩8,460|[DC-DC 컨버터](https://smartstore.naver.com/misoparts/products/5356716694)<br>[CAN 트랜시버](https://smartstore.naver.com/misoparts/products/5262031124)<br>[GPS 모듈](https://smartstore.naver.com/misoparts/products/5533550162)|
+|여러 부품|알파마이크로|₩9,280|₩3,000|₩12,280|[DC-DC 컨버터](https://smartstore.naver.com/misoparts/products/5356716694)<br>[CAN 트랜시버](https://smartstore.naver.com/misoparts/products/5262031124)<br>[GPS 모듈](https://smartstore.naver.com/misoparts/products/5533550162)<br>[STLink v2](https://smartstore.naver.com/misoparts/products/5263743411)<br>[UART to USB 컨버터](https://smartstore.naver.com/misoparts/products/5832238977)|
 
 최저가 부품 구성 합계: **약 ₩80,000**  
 (PCB 기판 스마트스토어, NodeMCU-32S Aliexpress 구매 시)
@@ -77,6 +77,8 @@ TMA-1을 구성하는 필수 부품 목록입니다.
 |1/4W LED 전류제한 저항<br>100Ω|R1-R6|6개|아무데서 아무거나|D1-D6 LED 공급 전압은 3.3V입니다.<br>LED 색깔별 전압강하에 맞게 적절한 저항값을 선정합니다.<br>[LED 직렬 저항 계산기](https://www.digikey.kr/ko/resources/conversion-calculators/conversion-calculator-led-series-resistor) / 대충 100Ω 박으면 얼추 됩니다.|
 |1/4W 전원 전압 측정 저항<br>9.1kΩ, 1.3kΩ|R23, R24|총 2개|아무데서 아무거나|LV 전압을 측정하는 전압 분배 저항입니다.<br>1/8 전압 분배 회로로, 각각 9.1k, 1.3k 저항을 사용해야 합니다.<br>STM32가 3.3V MCU이므로, 최대 26.4V까지 측정할 수 있습니다.|
 |2.54mm 헤더 핀|J2|1개|[엘레파츠](https://www.eleparts.co.kr/goods/view?no=4767) (₩150)|DEBUG 출력이 나오는 UART 헤더핀입니다.<br>3핀만 잘라서 쓰면 됩니다.|
+|STLink v2||1개|[알파마이크로](https://smartstore.naver.com/misoparts/products/5263743411) (₩2,490)|TMA-1에 펌웨어를 업로드하는데 사용되는 하드웨어 디버거입니다.|
+|UART to USB 컨버터||1개|[알파마이크로](https://smartstore.naver.com/misoparts/products/5832238977) (₩1,330)|TMA-1의 DEBUG UART 출력을 읽고, RTC를 동기화하는데 사용되는 컨버터입니다.|
 
 ## 2-2. TELEMETRY 영역 부품
 텔레메트리 실시간 무선 계측 기능을 사용하려면 장착해야 하는 부품 목록입니다.
