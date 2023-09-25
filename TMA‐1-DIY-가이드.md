@@ -59,7 +59,8 @@ TMA-1 기판에 사용되는 부품 목록입니다.
 |여러 부품|디바이스마트|₩14,740|₩2,700|₩17,440|[가속도 센서 1개](https://www.devicemart.co.kr/goods/view?no=1279459)<br>[GPS 안테나 1개](https://www.devicemart.co.kr/goods/view?no=14870400)<br>[메인 커넥터 1개](https://www.devicemart.co.kr/goods/view?no=26951)<br>[커넥터 플러그 1개](https://www.devicemart.co.kr/goods/view?no=22713)<br>[커넥터 터미널 30개](https://www.devicemart.co.kr/goods/view?no=3938)|
 |여러 부품|알파마이크로|₩5,460|₩3,000|₩8,460|[DC-DC 컨버터](https://smartstore.naver.com/misoparts/products/5356716694)<br>[CAN 트랜시버](https://smartstore.naver.com/misoparts/products/5262031124)<br>[GPS 모듈](https://smartstore.naver.com/misoparts/products/5533550162)|
 
-최저가 부품 구성 합계: **₩80,000**
+최저가 부품 구성 합계: **약 ₩80,000**  
+(PCB 기판 스마트스토어, NodeMCU-32S Aliexpress 구매 시)
 
 ## 2-1. 필수 부품
 
