@@ -50,7 +50,25 @@ Debug Mode를 비활성화해도 DEBUG UART 포트를 통한 RTC 동기화 기�
 STLink를 사용하여 런타임 디버깅을 사용할 것이 아니라면 항상 활성화된 상태로 둡니다.
 
 # 3. Build & Flash
+## 3-1. ST-Link Pin Configuration
+펌웨어를 업로드하려면 먼저 STLink를 통해 컴퓨터와 TMA-1을 연결해야 합니다.
+
+## 3-2. Flashing
 `FLASH TMA-1` 버튼을 누르면 설정한 옵션으로 펌웨어를 빌드하고 장비에 업로드합니다.
 
 최초 1회에 한해 빌드에 필요한 toolchain을 다운로드합니다. 약 1GB를 다운로드하며, 시간이 다소 소요됩니다.
 
+빌드 또는 플래싱에 실패했다면 콘솔에 출력되는 메시지를 복사하여 [Discussions](https://github.com/luftaquila/monolith/discussions)에 Q&A로 올리면 답변해 드립니다.
+
+`Clean` 버튼을 누르면 프로젝트 빌드 출력물을 모두 삭제합니다. 빌드에 계속 실패한다면 Clean 후 재시도해 보세요.
+
+# 4. RTC synchronization
+TMA-1의 RTC 시계를 컴퓨터와 동기화합니다.
+
+먼저 컴퓨터와 TMA-1의 DEBUG UART 핀 헤더를 UART to USB 컨버터를 통해 연결합니다.
+
+TMA-1의 `TX` 핀은 컨버터의 `RX`에, TMA-1의 `RX`는 컨버터의 `TX`에 연결합니다.
+
+`Sync RTC` 버튼을 누르고, UART to USB 컨버터의 COM 포트를 선택합니다.
+
+동기화에 여러 번 실패한다면, TMA-1 전원을 껐다 켠 후 재시도합니다.
