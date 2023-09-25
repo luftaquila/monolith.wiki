@@ -77,6 +77,7 @@ TMA-1을 구성하는 필수 부품 목록입니다.
 |5mm LED|D1-D6|6개|아무데서 아무거나|색깔은 취향에 맞게 골라 저항값만 맞춰 사용하면 됩니다.<br>개인적으로 [확산형 5mm 고휘도 LED](https://www.eleparts.co.kr/goods/brand?brand_code=3195)를 좋아합니다.|
 |1/4W LED 전류제한 저항<br>100Ω|R1-R6|6개|아무데서 아무거나|D1-D6 LED 공급 전압은 3.3V입니다.<br>LED 색깔별 전압강하에 맞게 적절한 저항값을 선정합니다.<br>[LED 직렬 저항 계산기](https://www.digikey.kr/ko/resources/conversion-calculators/conversion-calculator-led-series-resistor) / 대충 100Ω 박으면 얼추 됩니다.|
 |1/4W 전원 전압 측정 저항<br>9.1kΩ, 1.3kΩ|R23, R24|총 2개|아무데서 아무거나|LV 전압을 측정하는 전압 분배 저항입니다.<br>1/8 전압 분배 회로로, 각각 9.1k, 1.3k 저항을 사용해야 합니다.<br>STM32가 3.3V MCU이므로, 최대 26.4V까지 측정할 수 있습니다.|
+|2.54mm 헤더 핀|J1|1개|[엘레파츠[(https://www.eleparts.co.kr/goods/view?no=4767) (₩150)|DEBUG 출력이 나오는 UART 헤더핀입니다.<br>3핀만 잘라서 쓰면 됩니다.|
 
 ## 2-2. TELEMETRY 영역 부품
 텔레메트리 실시간 무선 계측 기능을 사용하려면 장착해야 하는 부품 목록입니다.
@@ -85,9 +86,7 @@ TMA-1을 구성하는 필수 부품 목록입니다.
 |:---:|:-:|:-:|:----|:-----:|
 |NodeMCU-32S Lua ESP32 개발보드|U2|1개|[엘레파츠](https://www.eleparts.co.kr/goods/view?no=12788080) (₩11,550)<br>[Aliexpress](https://ko.aliexpress.com/item/1005001636295529.html?gatewayAdapt=glo2kor) (₩6,100)|기왕 사는거 C타입으로 구매합시다. 2023년이잖아요.<br>알리에서는 `ESP32 CP2102 TYPE-C` 옵션을 선택해야 합니다.<br>PCB 모서리에 마운팅 홀이 없는 제품입니다.<br>ESP32-devkit 등 비슷한 제품이 많으니 주의합니다.|
 |1/4W 2.7kΩ I2C 풀업 저항|R41, R42|2개|아무데서 아무거나||
-|10uF EN핀 커패시터<br>(지름 5mm, 핀 피치 2mm)|C2|1개|아무데서 아무거나|NodeMCU 개발보드는 펌웨어 업로드 시 EN핀 스위치를 누르고 있어야 합니다.<br>EN과 GND 사이에 커패시터를 달면 스위치를 누르지 않아도 업로드가 가능합니다.<br>편의를 위해 존재하는 부품으로, 생략해도 됩니다.|
-|MOLEX 5267-02<br>I2C 로그 출력 커넥터|J2|1개|[디바이스마트](https://www.devicemart.co.kr/goods/view?no=417) (₩30)<br>[엘레파츠](https://www.eleparts.co.kr/goods/view?no=25235) (₩30)|STM32는 기록한 로그를 I2C를 통해 ESP32로 출력합니다.<br>이 때, I2C General Call Address인 0x00을 사용합니다.<br>별도의 MCU에서 I2C로 로그를 수신하고 싶을 때 사용하는 I2C 버스 커넥터입니다.<br>사용하지 않는다면 생략해도 됩니다.|
-|1열 40핀 핀헤더 소켓|U2|1개|[엘레파츠](https://www.eleparts.co.kr/goods/view?no=8942) (₩530)|ESP32 모듈을 추후 분리하고 싶다면 사용합니다.<br>ESP32 모듈은 19핀 헤더 2개를 사용하므로 40핀 1개를 잘라 쓰면 됩니다.<br>자르기에 자신이 없다면 2개 구매합시다.<br>선택 사항이므로 모듈을 분리할 계획이 없다면 생략해도 됩니다.|
+|10uF EN핀 커패시터<br>(지름 5mm, 핀 피치 2mm)|C1|1개|아무데서 아무거나|NodeMCU 개발보드는 펌웨어 업로드 시 EN핀 스위치를 누르고 있어야 합니다.<br>EN과 GND 사이에 커패시터를 달면 스위치를 누르지 않아도 업로드가 가능합니다.<br>편의를 위해 존재하는 부품으로, 생략해도 됩니다.|
 
 ## 2-3. CAN 영역 부품
 CAN 버스 트래픽 모니터링 기능을 사용하려면 장착해야 하는 부품 목록입니다.
