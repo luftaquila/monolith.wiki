@@ -19,8 +19,7 @@ PCBWay, JLCPCB 등 여러 업체에서 [PCB 거버 파일](https://github.com/lu
 직접 기판을 수정해 사용하고 싶다면 [device/hardware](https://github.com/luftaquila/monolith/tree/main/device/hardware) 에서 설계 파일을 다운받을 수 있습니다.
 
 ## 1.1 기판 둘러보기
-
-![image](https://github.com/luftaquila/monolith/assets/17094868/81b47832-9950-43b2-84ab-dbc14e8df884)
+![image](https://github.com/luftaquila/monolith/assets/17094868/413f154e-3aad-45a0-a56a-9bb2fb712915)
 
 ### 1.1.1 기능별 영역
 모노리스는 제작 비용을 최소화하기 위해 기능을 선택적으로 활성화할 수 있도록 개발되었습니다.
