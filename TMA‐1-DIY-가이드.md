@@ -150,8 +150,6 @@ ESP32 펌웨어는 개발 편의를 위하여 아두이노 IDE로 개발되었�
 
 [아두이노 IDE](https://www.arduino.cc/en/software)를 다운로드하여 설치합니다.
 
-설치가 완료되면 [device/telemetry/telemetry.ino](https://github.com/luftaquila/monolith/blob/main/device/telemetry/telemetry.ino) 파일을 아두이노 IDE로 엽니다.
-
 ### 3-2-2. ESP32 보드 패키지 설치
 *파일 - 환경설정 - 추가 보드 관리자 URL* 에 다음을 추가합니다.
 > https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json
@@ -185,6 +183,8 @@ ESP32 펌웨어는 개발 편의를 위하여 아두이노 IDE로 개발되었�
 ![image](https://github.com/luftaquila/monolith/assets/17094868/3a53a352-ecf1-4567-9422-6d57a7bb0e5f)
 
 ### 3-2-5. 업로드
+이 프로젝트의 [device/telemetry/telemetry.ino](https://github.com/luftaquila/monolith/blob/main/device/telemetry/telemetry.ino) 경로에 있는 ESP32 펌웨어 소스코드를 아두이노 IDE로 엽니다.
+
 ESP32를 컴퓨터와 연결하고 시리얼 포트를 선택합니다. 연결된 포트는 **장치 관리자 (devmgmt.msc)** 에서 확인할 수 있습니다.
 
 업로드 버튼 또는 `Ctrl + U` 를 눌러 프로그램을 업로드합니다.
