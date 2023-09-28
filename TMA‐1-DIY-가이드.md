@@ -68,7 +68,7 @@ TMA-1을 구성하는 필수 부품 목록입니다.
 |부품명|번호|수량|가격 및 구매처|비고|
 |:---:|:-:|:-:|:----|:-----:|
 |STM32F407VET6 개발보드|U1|1개|[디바이스마트](https://www.devicemart.co.kr/goods/view?no=1326905) (₩40,700)<br>[Aliexpress 1](https://ko.aliexpress.com/item/1005002761029797.html?gatewayAdapt=glo2kor) (₩18,000)<br>[Aliexpress 2](https://ko.aliexpress.com/item/4000311704641.html?gatewayAdapt=glo2kor) (₩16,500)|Aliexpress 2번은 신규 가입 할인 시 ₩11,300<br>국내와 해외 가격차가 2배가 넘으니 해외에서 미리 사 둡시다.|
-|2열 80핀 핀헤더 소켓|U1|2개|[엘레파츠](https://www.eleparts.co.kr/goods/view?no=8948) (₩950)|STM32 개발보드를 PCB에 꽂는 데 필요합니다.<br>실제로는 2*24핀만 필요하니 잘라서 사용하세요|
+|2열 80핀 핀헤더 소켓|U1|2개|[엘레파츠](https://www.eleparts.co.kr/goods/view?no=8948) (₩950)|STM32 개발보드를 PCB에 장착하는데 필요합니다.<br>실제로는 2*24핀만 필요하니 잘라서 사용하세요|
 |MP1584EN 3.3V DC-DC 컨버터|U3|1개|[엘레파츠](https://www.eleparts.co.kr/goods/view?no=4105031) (₩4,200)<br>[디바이스마트](https://www.devicemart.co.kr/goods/view?no=1321132) (₩2,200)<br>[알파마이크로](https://smartstore.naver.com/misoparts/products/5356716694) (₩580)<br>[Aliexpress](https://ko.aliexpress.com/item/1005003880292594.html?gatewayAdapt=glo2kor) (₩700)|디바이스마트와 알파마이크로 제품은 3.3V 고정이 아닌 가변 타입입니다.<br>가변저항 돌리면서 멀티미터로 3.3V 맞춰 놓고 사용하면 됩니다.|
 |MOLEX 5569-24A Main I/O 커넥터|J1|1개|[디바이스마트](https://www.devicemart.co.kr/goods/view?no=26951) (₩1,500)|[5566-24A](https://www.devicemart.co.kr/goods/view?no=358)를 사용해도 됩니다.|
 |MOLEX 5557-24R Main I/O 커넥터 플러그||1개|[디바이스마트](https://www.devicemart.co.kr/goods/view?no=22713) (₩550)||
@@ -85,9 +85,10 @@ TMA-1을 구성하는 필수 부품 목록입니다.
 
 |부품명|번호|수량|가격 및 구매처|비고|
 |:---:|:-:|:-:|:----|:-----:|
-|NodeMCU-32S Lua ESP32 개발보드|U2|1개|[엘레파츠](https://www.eleparts.co.kr/goods/view?no=12788080) (₩11,550)<br>[Aliexpress](https://ko.aliexpress.com/item/1005001636295529.html?gatewayAdapt=glo2kor) (₩6,100)|기왕 사는거 C타입으로 구매합시다. 2023년이잖아요.<br>알리에서는 `ESP32 CP2102 TYPE-C` 옵션을 선택해야 합니다.<br>PCB 모서리에 마운팅 홀이 없는 제품입니다.<br>ESP32-devkit 등 비슷한 제품이 많으니 주의합니다.|
+|NodeMCU-32S Lua ESP32 개발보드|U2|1개|[엘레파츠](https://www.eleparts.co.kr/goods/view?no=12788080) (₩11,550)<br>[Aliexpress](https://ko.aliexpress.com/item/1005001636295529.html?gatewayAdapt=glo2kor) (₩6,100)|기왕 사는거 C타입으로 구매합시다.<br>알리에서는 `ESP32 CP2102 TYPE-C` 옵션을 선택해야 합니다.<br>PCB 모서리에 마운팅 홀이 없는 제품입니다.<br>ESP32-devkit 등 비슷한 제품이 많으니 주의합니다.|
 |1/4W 2.7kΩ I2C 풀업 저항|R41, R42|2개|아무데서 아무거나||
-|10uF EN핀 커패시터<br>(지름 5mm, 핀 피치 2mm)|C1|1개|아무데서 아무거나|NodeMCU 개발보드는 펌웨어 업로드 시 EN핀 스위치를 누르고 있어야 합니다.<br>EN과 GND 사이에 커패시터를 달면 스위치를 누르지 않아도 업로드가 가능합니다.<br>편의를 위해 존재하는 부품으로, 생략해도 됩니다.|
+|1열 40핀 핀헤더 소켓|U2|1~2개|[엘레파츠](https://www.eleparts.co.kr/goods/view?no=8942) (₩530)|ESP32를 PCB에 장착하는데 필요합니다.<br>개발보드가 38핀이므로 1개를 잘라서도 사용할 수 있으나, 여유분을 두는 것을 추천합니다.<br>ESP32에 펌웨어를 업로드하려면 반드시 PCB에서 분리해야 합니다.<br>분리할 수 있도록 ESP32를 바로 납땜하지 말고 핀헤더로 PCB에 장착하세요.|
+|EN 10uF 커패시터|C1|-|-|EN 버튼을 누르지 않고 업로드가 가능하게 해주는 커패시터입니다. 장착하지 않아도 됩니다.|
 
 ## 2-3. CAN 영역 부품
 CAN 버스 트래픽 모니터링 기능을 사용하려면 장착해야 하는 부품 목록입니다.
@@ -185,6 +186,8 @@ ESP32 펌웨어는 개발 편의를 위하여 아두이노 IDE로 개발되었�
 ### 3-2-5. 업로드
 이 프로젝트의 [device/telemetry/telemetry.ino](https://github.com/luftaquila/monolith/blob/main/device/telemetry/telemetry.ino) 경로에 있는 ESP32 펌웨어 소스코드를 아두이노 IDE로 엽니다.
 
+* ***ESP32는 USB와 3.3V 전원을 동시에 연결할 수 없습니다. 반드시 펌웨어 업로드 시 ESP32 보드를 TMA-1에서 분리하고 진행하세요.***
+
 ESP32를 컴퓨터와 연결하고 시리얼 포트를 선택합니다. 연결된 포트는 **장치 관리자 (devmgmt.msc)** 에서 확인할 수 있습니다.
 
 업로드 버튼 또는 `Ctrl + U` 를 눌러 프로그램을 업로드합니다.
@@ -198,5 +201,3 @@ ESP32는 업로드 시 EN 버튼을 수동으로 눌러주어야 합니다. 빌�
 > Writing at 0x########
 
 문구가 나오기 시작하면 버튼을 떼도 됩니다.
-
-TMA-1 PCB의 TELEMETRY 영역에 있는 C1 10uF 커패시터를 달면 업로드 과정에서 EN 버튼을 누를 필요가 없습니다.
