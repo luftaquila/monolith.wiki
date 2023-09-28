@@ -139,4 +139,63 @@ NEO-6M/7M GPS 위치 정보 모니터링 기능을 사용하려면 장착해야 
 |외장 GPS 안테나|-|1개|[디바이스마트](https://www.devicemart.co.kr/goods/view?no=14870400) (₩8,800)||
 
 # 3. 펌웨어 업로드
-하드웨어를 다 제작했다면 [TMA-1 설정 도구](https://github.com/luftaquila/monolith/wiki/TMA%E2%80%901-%EC%84%A4%EC%A0%95-%EB%8F%84%EA%B5%AC-%EA%B0%80%EC%9D%B4%EB%93%9C)를 통해 기능을 설정하고 펌웨어를 빌드하여 업로드합니다.
+## 3-1. TMA-1 펌웨어
+하드웨어를 다 제작했다면 [TMA-1 설정 도구](https://github.com/luftaquila/monolith/wiki/TMA%E2%80%901-%EC%84%A4%EC%A0%95-%EB%8F%84%EA%B5%AC-%EA%B0%80%EC%9D%B4%EB%93%9C)를 통해 기능을 설정하고 펌웨어를 빌드해 업로드합니다.
+
+## 3-2. ESP32 펌웨어
+텔레메트리 기능을 사용하는 경우, PCB의 TELEMETRY 영역에 장착한 ESP32에도 펌웨어를 업로드해야 합니다. 
+
+### 3-2-1. 아두이노 IDE 설치
+ESP32 펌웨어는 개발 편의를 위하여 아두이노 IDE로 개발되었습니다. 
+
+[아두이노 IDE](https://www.arduino.cc/en/software)를 다운로드하여 설치합니다.
+
+### 3-2-2. ESP32 보드 패키지 설치
+*파일 - 환경설정 - 추가 보드 관리자 URL* 에 다음을 추가합니다.
+> https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json
+
+`Ctrl + Shift + B` 를 눌러 보드 관리자를 연 후, esp32를 검색해 *esp32* by Espressif Systems 보드(사진 아래쪽)를 설치합니다.
+
+![image](https://github.com/luftaquila/monolith/assets/17094868/a1b83159-3a42-4ba7-b9a1-bf0107b05f63)
+
+### 3-2-3. 라이브러리 설치
+`Ctrl + Shift + I`를 눌러 라이브러리 관리자를 엽니다.
+
+다음 라이브러리를 모두 설치합니다. 비슷한 이름의 다른 라이브러리를 설치하지 않도록 주의합니다.
+
+* [ArduinoJson](https://github.com/bblanchon/ArduinoJson)
+* [RingBuffer](https://github.com/Locoduino/RingBuffer)
+* [arduinoWebSockets](https://github.com/Links2004/arduinoWebSockets)
+
+![image](https://github.com/luftaquila/monolith/assets/17094868/f1b760d6-fec1-4120-a8e1-6e8f1cf5990c)
+
+
+### 3-2-4. ESP32 설정
+*도구* 를 눌러 ESP32 코어를 다음과 같이 설정합니다.
+
+* Board: *ESP32 Dev Module*
+* CPU Frequency: 240MHz(WiFi/BT)
+* Core Debug Level: None
+* Events Run on: Core 1
+* Arduino Runs on: Core 0
+
+다른 설정값은 모두 기본값으로 둡니다.
+
+![image](https://github.com/luftaquila/monolith/assets/17094868/3a53a352-ecf1-4567-9422-6d57a7bb0e5f)
+
+### 3-2-5. 업로드
+ESP32를 컴퓨터와 연결하고 시리얼 포트를 선택합니다. 연결된 포트는 **장치 관리자 (devmgmt.msc)** 에서 확인할 수 있습니다.
+
+업로드 버튼 또는 `Ctrl + U` 를 눌러 프로그램을 업로드합니다.
+
+ESP32는 업로드 시 EN 버튼을 수동으로 눌러주어야 합니다. 빌드 시 
+
+> Connecting.........
+
+문구가 나오면 보드의 EN 버튼(오른쪽)을 꾹 누릅니다.
+
+> Writing at 0x########
+
+문구가 나오기 시작하면 버튼을 떼도 됩니다.
+
+TMA-1 PCB의 TELEMETRY 영역에 있는 C1 10uF 커패시터를 달면 업로드 과정에서 EN 버튼을 누를 필요가 없습니다.
