@@ -3,37 +3,33 @@
 TMA-1 데이터로거 하드웨어를 제작하고, 펌웨어를 업로드하여 사용하는 방법을 설명합니다.
 
 # 1. PCB
-TMA-1을 제작하려면 먼저 기판이 있어야 합니다.
+TMA-1을 제작하려면 먼저 기판이 있어야 합니다. TMA-1의 회로와 PCB는 KiCAD 7.0으로 설계되었습니다.
 
-TMA-1의 회로와 PCB는 KiCAD 7.0으로 설계되었습니다.
-
-PCBWay, JLCPCB 등 여러 업체에서 [PCB 거버 파일](https://github.com/luftaquila/monolith/blob/main/device/hardware/gerber/gerber.zip)을 업로드하고 온라인으로 PCB 샘플을 주문할 수 있습니다.
+[PCB 거버 파일](https://github.com/luftaquila/monolith/blob/main/device/hardware/gerber/gerber.zip)을 다운받은 후, PCB 업체에 샘플 PCB를 주문할 수 있습니다.
 
 * [PCBWay](https://www.pcbway.com/QuickOrderOnline.aspx) (최소 5장, $39.72)
 * [JLCPCB](https://jlcpcb.com/) (최소 5장, $11.00)
 
-거버 압축 파일을 업로드하면 자동으로 크기를 계산해 견적을 내 줍니다.
+위 업체들은 사이트에 거버 파일을 업로드하면 자동으로 견적이 나오고 온라인으로 주문이 가능합니다. 세부 설정은 건드릴 필요 없이 PCB 색상만 골라서 주문하면 됩니다.
 
-설정은 건드릴 필요 없이 기본 설정 그대로, PCB 색상만 골라서 주문하면 됩니다.
+또는 이미 제작된 PCB를 [여기](https://smartstore.naver.com/luftaquila/products/9276108157)에서 구매할 수 있습니다.
 
-직접 기판을 수정해 사용하고 싶다면 [device/hardware](https://github.com/luftaquila/monolith/tree/main/device/hardware) 에서 설계 파일을 다운받을 수 있습니다.
+직접 기판을 수정해 사용하고 싶다면 [device/hardware](https://github.com/luftaquila/monolith/tree/main/device/hardware)에서 설계 파일을 다운받을 수 있습니다.
 
 ## 1.1 기판 둘러보기
-![image](https://github.com/luftaquila/monolith/assets/17094868/413f154e-3aad-45a0-a56a-9bb2fb712915)
+![image](https://github.com/luftaquila/monolith/assets/17094868/12549aa7-956e-427c-8acb-b95493dd59a4)
 
 ### 1.1.1 기능별 영역
 모노리스는 제작 비용을 최소화하기 위해 기능을 선택적으로 활성화할 수 있도록 개발되었습니다.
 
 각 기능을 담당하는 영역이 PCB에 표시되어 있습니다. (**TELEMETRY**, **CAN**, **DIGITAL**, **ANALOG**, **PULSE**, **ACCELEROMETER**, **GPS**)
 
-사용하지 않는 기능은 부품을 장착할 필요가 없습니다. 설정 도구에서 해당 기능을 비활성화하기만 하면 됩니다.
+사용하지 않는 기능은 부품을 장착할 필요가 없으며 설정 도구에서 해당 기능을 비활성화하기만 하면 됩니다.
 
 ### 1.1.2 저항
-저항값이 정해져 있는 저항은 기판의 저항 풋프린트에 해당 저항값이 적혀 있습니다.
+저항값이 정해져 있는 저항은 기판 풋프린트에 해당 저항값이 적혀 있습니다. 풋프린트에 숫자가 없다면 각자 설계에 맞는 적절한 저항값을 정해 장착하면 됩니다.
 
-풋프린트에 숫자가 없다면 각자 설계에 맞는 적절한 저항값을 정해 장착하면 됩니다.
-
-저항값을 직접 계산해야 하는 저항들은 **ANALOG** 영역(R25-R32)과 **PULSE** 영역(R35, R36) 에만 있습니다.
+값을 직접 정해야 하는 저항들은 **ANALOG** 영역(R25-R32)과 **PULSE** 영역(R35, R36) 에만 있습니다.
 
 
 # 2. BOM (Bill of Materials)
