@@ -43,9 +43,18 @@ TMA-1의 주요 기능은 모두 STM32F4 개발보드가 담당합니다. 펌웨
 
 
 ## 펌웨어 업로드
-펌웨어를 업로드하려면 먼저 STLink를 통해 컴퓨터와 TMA-1을 연결해야 합니다.
+STLink는 DIY 가이드의 BOM 항목에서 설명한 것과 같이 [이 제품](https://smartstore.naver.com/misoparts/products/5263743411)을 사용합니다. 다른 것도 무방합니다.
 
-STLink가 연결된 채로 장비에 전원을 공급하고 `FLASH TMA-1` 버튼을 누르면 자동으로 펌웨어를 빌드하고 장비에 업로드합니다.
+먼저 STLink를 컴퓨터에 연결하기 전에 [STLink Driver](https://www.st.com/en/development-tools/stsw-link009.html)를 설치합니다.
+
+STM32F4 개발보드와 STLink의 `SWDIO`, `SWCLK`, `GND`를 서로 연결하고, STLink를 컴퓨터와 연결합니다.
+
+![image](https://github.com/luftaquila/monolith/assets/17094868/a483f51e-0b09-4d7f-8b6a-e2e56ce44483)
+
+![image](https://github.com/luftaquila/monolith/assets/17094868/cf3326a7-1c13-4814-8dfb-94a49735bc97)
+
+
+장비에 전원을 공급하고 `FLASH TMA-1` 버튼을 누르면 자동으로 펌웨어를 빌드하고 장비에 업로드합니다.
 
 작업이 실패했다면 콘솔에 출력되는 메시지를 복사하여 [Discussions](https://github.com/luftaquila/monolith/discussions)에 Q&A로 올리면 됩니다.
 
