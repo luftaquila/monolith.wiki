@@ -68,6 +68,8 @@ TMA-1의 `TX` 핀은 컨버터의 `RX`에, TMA-1의 `RX`는 컨버터의 `TX`에
 ## Options
 ESP32가 연결할 Wi-Fi Hotspot과 텔레메트리 채널 등을 설정합니다.
 
+ESP32는 차량에 탑승하는 드라이버의 스마트폰 핫스팟 네트워크와 연결하여 인터넷에 접속합니다.
+
 * Wi-Fi Hotspot SSID<br>ESP32가 연결할 Wi-Fi 핫스팟 네트워크의 이름입니다.
 * Wi-Fi Hotspot Password<br>핫스팟 네트워크의 비밀번호입니다.
 * Channel Name<br>서버 사용자 등록 시 설정한 채널 이름입니다.
@@ -75,4 +77,5 @@ ESP32가 연결할 Wi-Fi Hotspot과 텔레메트리 채널 등을 설정합니�
 * Server Name<br>사용할 TMA-2 텔레메트리 서버 주소입니다.<br>별도로 구축하지 않았다면 기본값인 `monolith.luftaquila.io`로 둡니다.
 * COM Port<br>펌웨어 업로드 시 사용할 시리얼 포트입니다.<br>공란으로 두면 자동으로 CP2102 UART 칩셋을 찾아 업로드를 시도합니다.<br>업로드가 잘 되지 않는다면 장치 관리자에서 정확한 시리얼 포트를 찾아 포트 이름을 입력합니다.
 
+## 펌웨어 업로드
 ESP32의 C타입 USB 단자와 컴퓨터를 연결하고 `Flash ESP32` 버튼을 누르기만 하면 모든 과정을 자동으로 진행합니다.
