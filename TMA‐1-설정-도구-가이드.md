@@ -1,5 +1,7 @@
 TMA-1 데이터로거의 기능을 활성화/비활성화하여 펌웨어를 빌드하고 장비에 업로드하는 도구입니다.
 
+<img src='https://github.com/luftaquila/monolith/assets/17094868/9a511364-806c-4d61-9d72-e0326a6888e1' style='width: 700px'>
+
 # 0. Prerequisites
 TMA-1 설정 도구는 파이썬으로 작성되어 있습니다.
 
@@ -10,19 +12,20 @@ TMA-1 설정 도구는 파이썬으로 작성되어 있습니다.
 파이썬을 설치했는데 cmd에서 파이썬이 호출되지 않는다면 파이썬이 PATH에 등록되어 있는지 확인합니다.
 
 # 1. Installation
-1. 이 프로젝트를 [다운로드](https://github.com/luftaquila/monolith/archive/refs/heads/main.zip)하고 압축을 풀어 *builder* 디렉토리로 이동합니다.
-1. `install.bat` 파일을 실행해 파이썬 라이브러리 dependency를 설치합니다.
-1. `run.bat` 파일을 실행해 설정 도구를 실행합니다. 또는 같은 경로에서 `python main.py` 명령을 실행합니다.
+1. [릴리즈 페이지](https://github.com/luftaquila/monolith/releases)에서 monolith 최신 버전을 다운로드하고 압축을 해제합니다.
+1. *monolith* 디렉토리를 C드라이브 아래로 옮깁니다. (`C:\monolith`)
+1. *builder* 디렉토리의 `requirements.bat` 을 실행해 dependency를 설치합니다.
+1. `run.bat` 을 실행해 설정 도구를 실행합니다. 또는 같은 경로에서 `python main.py` 명령을 실행합니다.
+
+모노리스의 설치 경로가 길면 ESP32 펌웨어 빌드 중 오류가 발생합니다. C드라이브 아래에 monolith 디렉토리를 두는 것을 권장합니다.
 
 # 2. Options
 [TMA‐1 기능 및 사용 가이드](https://github.com/luftaquila/monolith/wiki/TMA%E2%80%901-%EA%B8%B0%EB%8A%A5-%EB%B0%8F-%EC%82%AC%EC%9A%A9-%EA%B0%80%EC%9D%B4%EB%93%9C)를 참고하여 사용할 기능을 활성화합니다.
 
-<img src='https://github.com/luftaquila/monolith/assets/17094868/777abf48-260e-419d-ae2a-219d4cdcddc9' width='700px'>
-
-## 2-1. Datalogging
-### 2-1-1. Output
+* Datalogging
+  * Output
 로그 출력 채널을 설정합니다.
-#### SD Card
+    *SD Card
 Micro SD 카드에 로그를 저장합니다. 기본으로 활성화되어 있으며 비활성화할 수 없습니다.
 
 #### Telemetry
