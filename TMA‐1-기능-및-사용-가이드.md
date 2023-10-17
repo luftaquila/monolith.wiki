@@ -3,6 +3,9 @@
 |Parameter|Min|Typ|Max|Unit|
 |:--------|:-:|:-:|:-:|:--:|
 |Supply Voltage|4.5|12|28|V|
+|Power Consumption||||W|
+
+ESP32의 C타입 USB 단자를 통해서도 TMA-1 전체에 전원을 공급할 수 있습니다.
 
 ## Mechanical Characteristics
 ![image](https://github.com/luftaquila/monolith/assets/17094868/0893c5a5-b3e7-49ed-b4df-6bdedbebff38)
