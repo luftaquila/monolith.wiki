@@ -54,7 +54,7 @@ sudo systemctl restart nginx
 ### Linux 서비스 등록
 다음 명령을 실행해 모노리스 서비스를 등록하고 실행합니다.
 ```
-sudo cp monolith.service /etc/system/system
+sudo cp monolith/server/monolith.service /etc/system/system
 sudo systemctl daemon-reload
 sudo systemctl enable monolith
 sudo systemctl start monolith
