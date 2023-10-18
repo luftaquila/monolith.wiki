@@ -20,9 +20,9 @@ It also includes instructions on how to build a TMA-2 relay server and a guide t
 
 If you have any problems or questions while using it, you can post it as a Q&A in the [Discussions](https://github.com/luftaquila/monolith/discussions) tab.
 
- 1. [[EN] TMA‐1 Configuration Tool Guide](https://github.com/luftaquila/monolith/wiki/%5BEN%5D-TMA%E2%80%901-Configuration-Tool-Guide)
- 2. [[EN] TMA‐1 Features and Usage Guide](https://github.com/luftaquila/monolith/wiki/%5BEN%5D-TMA%E2%80%901-Features-and-Usage-Guide)
- 3. [[EN] TMA‐1 DIY Guide](https://github.com/luftaquila/monolith/wiki/%5BEN%5D-TMA%E2%80%901-DIY-Guide)
+ 1. [[EN] TMA‐1 Features and Usage Guide](https://github.com/luftaquila/monolith/wiki/%5BEN%5D-TMA%E2%80%901-Features-and-Usage-Guide)
+ 2. [[EN] TMA‐1 DIY Guide](https://github.com/luftaquila/monolith/wiki/%5BEN%5D-TMA%E2%80%901-DIY-Guide)
+ 3. [[EN] TMA‐1 Configuration Tool Guide](https://github.com/luftaquila/monolith/wiki/%5BEN%5D-TMA%E2%80%901-Configuration-Tool-Guide)
  4. [[EN] TMA‐2 Server Setup Guide](https://github.com/luftaquila/monolith/wiki/%5BEN%5D-TMA%E2%80%902-Server-Setup-Guide)
  5. [[EN] TMA‐2 Client Usage Guide](https://github.com/luftaquila/monolith/wiki/%5BEN%5D-TMA%E2%80%902-Client-Usage-Guide)
  6. [[EN] TMA‐3 Data Analysis Tool Guide](https://github.com/luftaquila/monolith/wiki/%5BEN%5D-TMA%E2%80%903-Data-Analysis-Tool-Guide)
