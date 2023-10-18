@@ -80,14 +80,14 @@ CAN 통신을 감지하면 보드의 `CAN` LED가 켜지며, 버스 에러를 �
 
 TMA-1 설정 도구의 *Datalogging - Sensors - CAN* 옵션을 켜야 활성화됩니다.
 
-### CAN Message ID
-CAN 2.0에서는 메시지 ID를 표현하는데 standard format에 11개, extended format에 29개 비트를 사용합니다.
+### CAN Message
+메시지 ID를 표현하는데 CAN 2.0A(standard)는 11개, CAN 2.0B(extended format)는 29개 비트를 사용합니다.
 
 TMA-1은 [로그 프로토콜](https://github.com/luftaquila/monolith/wiki/%EB%A1%9C%EA%B7%B8-%ED%94%84%EB%A1%9C%ED%86%A0%EC%BD%9C) 규격상 CAN ID를 저장하는 key 필드에 8개 비트만 사용할 수 있습니다.
 
 따라서, 모든 CAN 메시지는 ID를 `0xFF`와 AND 연산한 하위 8개 비트만 로그에 KEY로 기록됩니다.
 
-즉 `0b11110000(0xF0)`과 `0b11011110000(0x6F0)`은 로그에서 동일한 메시지 ID로 취급받게 됩니다.
+즉 `0b11110000(0xF0)`과 `0b11011110000(0x6F0)`은 로그에서 동일한 메시지 ID로 취급받고, key 값으로 0xF0이 저장됩니다.
 
 ### 종단 저항
 CAN 버스에는 버스 양 끝단에 120Ω 종단 저항이 하나씩, 총 2개 존재해야 합니다.
