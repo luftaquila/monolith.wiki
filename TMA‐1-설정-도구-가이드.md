@@ -49,7 +49,7 @@ TMA-1의 주요 기능은 모두 STM32F4 개발보드가 담당합니다. 펌웨
 
 
 ## 펌웨어 업로드
-STLink는 DIY 가이드의 BOM 항목에서 설명한 것과 같이 [이 제품](https://smartstore.naver.com/misoparts/products/5263743411)을 사용합니다. 다른 것도 무방합니다.
+STLink는 [이 제품](https://smartstore.naver.com/misoparts/products/5263743411)을 사용합니다. 다른 것도 무방합니다.
 
 먼저 STLink를 컴퓨터에 연결하기 전에 [STLink Driver](https://www.st.com/en/development-tools/stsw-link009.html)를 설치합니다.
 
