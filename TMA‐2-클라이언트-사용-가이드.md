@@ -1,4 +1,3 @@
-# TMA-2 실시간 원격 계측 모니터
 TMA-1이 전송한 데이터를 실시간으로 모니터링하기 위한 웹 클라이언트입니다.
 
 https://monolith.luftaquila.io/live/ 에서 서비스됩니다.
