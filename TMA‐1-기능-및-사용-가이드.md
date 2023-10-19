@@ -32,7 +32,7 @@ SD 카드를 정상적으로 인식한 경우 TMA-1의 `SD` LED가 켜지며, SD
 [프로토콜](https://github.com/luftaquila/monolith/wiki/%EB%A1%9C%EA%B7%B8-%ED%94%84%EB%A1%9C%ED%86%A0%EC%BD%9C)에 따라 바이너리 형식으로 저장된 로그를 사람이 읽을 수 있는 파일로 변환하려면 [TMA-3 데이터 분석 도구 가이드](https://github.com/luftaquila/monolith/wiki/TMA%E2%80%903-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%B6%84%EC%84%9D-%EB%8F%84%EA%B5%AC-%EA%B0%80%EC%9D%B4%EB%93%9C)를 참고하세요.
 
 * RTC 시간 동기화를 최소 1회 먼저 하고 장비를 재부팅해야 로그 파일 이름이 실제 시간으로 제대로 저장됩니다.
-* 로그 파일 이름은 `YYYY-MM-DD-HH-mm-ss.log` 형식으로 정해지며, TMA-3가 로그 발생 시간을 계산하는데 사용하므로 변경해서는 안 됩니다.
+* 로그 파일 이름은 `YYYY-MM-DD-HH-mm-ss.log` 형식으로 정해지며, TMA-3가 로그 발생 시각을 계산하는데 사용하므로 변경해서는 안 됩니다.
 
 <br>
 
