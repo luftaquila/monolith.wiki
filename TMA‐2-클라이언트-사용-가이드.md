@@ -108,16 +108,23 @@ CAN 메시지에서 특정 부분만을 분리해 데이터로 표시할 수 있
 
 * **CAN ID**: CAN 메시지 ID를 설정합니다.
 * **데이터 기본 단위**: CAN 메시지를 바이트 단위로 분리할 것인지, 비트 단위로 분리할 것인지 선택합니다.
-  * Byte 단위 분리
+  * Byte 단위
     * Endian: 표시할 데이터가 CAN 메시지에 저장된 방식(엔디언)을 지정합니다.
     * Byte #: 표시할 데이터를 가지고 있는 시작과 끝 바이트 번호를 지정합니다.
-  * Bit 단위 분리
+  * Bit 단위
     * Bit #: 표시할 데이터를 가지고 있는 시작과 끝 비트 번호를 지정합니다.
 
-> Bit 단위 분리 기능은 아직 지원하지 않습니다. ([#7](https://github.com/luftaquila/monolith/issues/7))
+> Bit 단위 데이터 분리 기능은 아직 지원하지 않습니다. ([#7](https://github.com/luftaquila/monolith/issues/7))
 <br>
 
 ## 2-3. UI export/import
+UI 설정 또한 브라우저에 저장됩니다. 다른 브라우저를 사용하여 접속하면 UI를 새로 설정해야 합니다.
+
+매번 UI를 일일히 다시 설정하지 않도록 UI 내보내기와 불러오기 기능을 지원합니다.
+
+`UI 설정 내보내기` 버튼을 누르면 현재 설정된 UI가 `ui_config.json` 파일로 다운로드됩니다.
+
+`UI 설정 불러오기` 버튼을 누르면 파일 업로드 팝업이 표시됩니다. 내보냈던 `ui_config.json` 파일을 선택하고 확인 버튼을 누르면, 해당 UI가 그대로 적용됩니다.
 
 <details>
 <summary> ui_config.json 예시</summary>
