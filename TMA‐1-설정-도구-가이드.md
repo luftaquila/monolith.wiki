@@ -1,19 +1,23 @@
 TMA-1 데이터로거의 기능을 활성화/비활성화하여 펌웨어를 빌드하고 장비에 업로드하는 GUI 도구입니다.
 
-최초 1회에 한하여 약 1.2GB를 인터넷에서 다운로드하며, 최소 5.2GB의 저장 공간이 필요합니다.
+펌웨어 작업 중에는 GUI가 응답없음 상태가 됩니다. 콘솔 출력 메시지를 보면서 기다리면 돌아옵니다.
 
-펌웨어 플래싱 작업 중에는 GUI가 응답없음 상태가 됩니다. 콘솔 출력 메시지를 보면서 기다리면 돌아옵니다.
+<br>
 
-<img src='https://github.com/luftaquila/monolith/assets/17094868/e83e22da-e4ef-4a65-abde-639a639b3cd6' width='700px'>
+<img src='https://github.com/luftaquila/monolith/assets/17094868/2350a23e-c4a7-4766-830a-d4313ee9fbee' width='700px'>
+
+<br>
 
 # 0. Prerequisites
-TMA-1 설정 도구는 파이썬으로 작성되어 있습니다.
+TMA-1 설정 도구는 파이썬으로 작성되어 있습니다. 파이썬이 설치되어 있지 않다면 설치합니다.
 
-파이썬이 설치되어 있지 않다면 https://www.python.org/downloads/ 에서 파이썬을 다운로드하여 설치합니다.
+[다운로드](https://www.python.org/downloads/) / [설치 방법](https://coding-factory.tistory.com/953)
 
-설치 방법은 https://coding-factory.tistory.com/953 를 참고합니다.
+cmd에서 파이썬이 실행되지 않는다면 파이썬이 PATH에 등록되어 있는지 확인합니다.
 
-파이썬을 설치했는데 cmd에서 파이썬이 호출되지 않는다면 파이썬이 PATH에 등록되어 있는지 확인합니다.
+TMA-1 설정 도구는 최초 1회에 한하여 약 1.2GB를 인터넷에서 다운로드하며, 최소 5.2GB의 저장 공간이 필요합니다.
+
+<br>
 
 # 1. Installation
 1. [릴리즈 페이지](https://github.com/luftaquila/monolith/releases)에서 monolith 최신 버전을 다운로드하고 압축을 해제합니다.
@@ -22,6 +26,8 @@ TMA-1 설정 도구는 파이썬으로 작성되어 있습니다.
 1. `run.bat` 을 실행해 설정 도구를 실행합니다. 또는 같은 경로에서 `python main.py` 명령을 실행합니다.
 
 모노리스의 설치 경로가 길면 ESP32 펌웨어 빌드 중 오류가 발생합니다. C드라이브 아래에 monolith 디렉토리를 두는 것을 권장합니다.
+
+<br>
 
 # 2. STM32
 TMA-1의 주요 기능은 모두 STM32F4 개발보드가 담당합니다. 펌웨어를 업로드해야 정상적으로 작동합니다.
@@ -70,6 +76,8 @@ TMA-1의 `TX` 핀은 컨버터의 `RX`에, TMA-1의 `RX`는 컨버터의 `TX`에
 `Sync RTC` 버튼을 누르고, UART to USB 컨버터의 COM 포트를 선택하면 동기화가 진행됩니다.
 
 동기화에 여러 번 실패한다면 TMA-1 전원을 껐다 켠 후 재시도합니다.
+
+<br>
 
 # 3. ESP32
 텔레메트리 기능을 사용하려면 ESP32에도 펌웨어를 업로드해야 합니다.
