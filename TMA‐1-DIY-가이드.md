@@ -5,16 +5,22 @@ TMA-1 데이터로거 하드웨어를 제작하고, 펌웨어를 업로드하여
 # 1. PCB
 TMA-1을 제작하려면 먼저 기판이 있어야 합니다. TMA-1의 회로와 PCB는 KiCAD 7.0으로 설계되었습니다.
 
-[PCB 거버 파일](https://github.com/luftaquila/monolith/blob/main/device/hardware/gerber/gerber.zip)을 다운받은 후, PCB 업체에 샘플 PCB를 주문할 수 있습니다.
+직접 기판을 수정해 사용하고 싶다면 [device/hardware](https://github.com/luftaquila/monolith/tree/main/device/hardware)에서 설계도를 다운받을 수 있습니다.
+
+### 제작
+[PCB 거버 파일](https://github.com/luftaquila/monolith/blob/main/device/hardware/gerber/gerber.zip)을 다운받은 후 PCB 업체에 샘플 PCB를 주문합니다.
 
 * [PCBWay](https://www.pcbway.com/QuickOrderOnline.aspx) (최소 5장, $39.72)
 * [JLCPCB](https://jlcpcb.com/) (최소 5장, $11.00)
 
-위 업체들은 사이트에 거버 파일을 업로드하면 자동으로 견적이 나오고 온라인으로 주문이 가능합니다. 세부 설정은 건드릴 필요 없이 PCB 색상만 골라서 주문하면 됩니다.
+각 업체 사이트에 거버 파일을 업로드하면 자동으로 견적이 나오고 온라인으로 주문이 가능합니다. PCB 색상만 골라서 주문하면 됩니다.
 
-또는 이미 제작된 PCB를 [여기](https://smartstore.naver.com/luftaquila/products/9276108157)에서 구매할 수 있습니다.
+> 모노리스 TMA-1의 프로토타입은 PCBWay에서 지원받아 제작되었습니다.
 
-직접 기판을 수정해 사용하고 싶다면 [device/hardware](https://github.com/luftaquila/monolith/tree/main/device/hardware)에서 설계 파일을 다운받을 수 있습니다.
+### 구매
+이미 제작된 PCB를 [여기](https://smartstore.naver.com/luftaquila/products/9276108157)에서 구매할 수 있습니다.
+
+<br>
 
 ## 기판 둘러보기
 ![image](https://github.com/luftaquila/monolith/assets/17094868/12549aa7-956e-427c-8acb-b95493dd59a4)
@@ -31,30 +37,28 @@ TMA-1을 제작하려면 먼저 기판이 있어야 합니다. TMA-1의 회로�
 
 값을 직접 정해야 하는 저항들은 **ANALOG** 영역(R25-R32)과 **PULSE** 영역(R35, R36) 에만 있습니다.
 
+<br>
 
 # 2. BOM (Bill of Materials)
 TMA-1 기판에 사용되는 부품 목록입니다.
 
-* 표시된 수량은 제작에 필요한 최소 수량입니다. 실제로는 보다 여유롭게 구매하세요
-* 가격은 글 작성 시점의 대략적인 가격입니다. 제작 비용을 가늠하기 위한 용도로만 사용하세요.
+* 표시된 수량은 제작에 필요한 최소 수량입니다.
+* 가격은 글 작성 시점의 대략적인 가격입니다.
 
 ## 2-0. BOM 리스트
-아래 모든 부품들을 담아놓은 BOM 리스트입니다.
+필요한 모든 부품들을 담아놓은 BOM 리스트입니다.
 
-최대한 많은 부품을 엘레파츠에서 담고, 일부 없는 부품은 디바이스마트에서 담았습니다.
-
-가격차가 2배 이상인 부품은 다른 곳에서 담았습니다.
+최대한 많은 부품을 엘레파츠에서 담고, 일부 없는 부품은 디바이스마트에서, 가격차가 2배 이상인 부품은 가장 저렴한 곳에서 담았습니다.
 
 |항목|판매처|가격|배송비|계|링크|
-|:--:|:---:|:--:|:---|:---:|:---:|
+|:--:|:---:|:--:|:---|:---:|:---:| 
 |PCB|JLCPCB|$11.00<br>₩10,000|$6.98 (E-express)<br>₩4,000|$18 (약 ₩24,000)<br>₩14,000|[JLCPCB](https://jlcpcb.com/)<br>[하라는코딩은안하고](https://smartstore.naver.com/luftaquila/products/9276108157)|
 |STM32F407 개발보드|Aliexpress|₩16,500|₩0|₩16,500|[Aliexpress](https://ko.aliexpress.com/item/4000311704641.html?gatewayAdapt=glo2kor)|
 |여러 부품|엘레파츠|₩25,000|₩2,700|₩27,700|[엘레파츠 BOM 리스트](https://www.eleparts.co.kr/bom/share?pj_seq=E3L8J7VG6&hseq=XYUE4BI3)|
 |여러 부품|디바이스마트|₩14,740|₩2,700|₩17,440|[가속도 센서 1개](https://www.devicemart.co.kr/goods/view?no=1279459)<br>[GPS 안테나 1개](https://www.devicemart.co.kr/goods/view?no=14870400)<br>[메인 커넥터 1개](https://www.devicemart.co.kr/goods/view?no=26951)<br>[커넥터 플러그 1개](https://www.devicemart.co.kr/goods/view?no=22713)<br>[커넥터 터미널 30개](https://www.devicemart.co.kr/goods/view?no=3938)|
 |여러 부품|알파마이크로|₩9,280|₩3,000|₩12,280|[DC-DC 컨버터](https://smartstore.naver.com/misoparts/products/5356716694)<br>[CAN 트랜시버](https://smartstore.naver.com/misoparts/products/5262031124)<br>[GPS 모듈](https://smartstore.naver.com/misoparts/products/5533550162)<br>[STLink v2](https://smartstore.naver.com/misoparts/products/5263743411)<br>[UART to USB 컨버터](https://smartstore.naver.com/misoparts/products/5832238977)|
 
-최저가 부품 구성 합계: **약 ₩80,000**  
-(PCB 기판 스마트스토어, NodeMCU-32S Aliexpress 구매 시)
+총 구매 비용 약 ₩80,000 ~ ₩90,000
 
 ## 2-1. 필수 부품
 
