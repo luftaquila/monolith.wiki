@@ -7,10 +7,6 @@ https://monolith.luftaquila.io/live/ 에서 서비스됩니다.
 
 <br>
 
-![image](https://github.com/luftaquila/monolith/assets/17094868/d52c743d-400a-4a79-9cdb-e7f19066146d)
-
-<br>
-
 # 1. 차량 ID 설정
 우선 `차량 ID 설정` 버튼을 눌러 사용자 등록 시 정한 차량 ID와 key를 입력합니다.
 
