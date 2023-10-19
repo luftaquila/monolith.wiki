@@ -20,7 +20,7 @@ https://monolith.luftaquila.io/live/ 에서 서비스됩니다.
 
 ![image](https://github.com/luftaquila/monolith/assets/17094868/d9d91bb7-99cc-4235-a75a-6b1ad751e486)
 
-* 차량 ID와 key 설정은 브라우저에 저장됩니다. 다른 브라우저로 페이지에 접속하면 다시 설정해야 합니다.
+* 설정한 차량 ID와 key는 해당 브라우저에 저장됩니다. 다른 브라우저로 페이지에 접속하면 다시 설정해야 합니다.
 
 <br>
 
