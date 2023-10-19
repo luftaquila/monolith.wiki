@@ -3,7 +3,7 @@ TMA-1이 전송한 데이터를 실시간으로 모니터링하기 위한 웹 �
 
 https://monolith.luftaquila.io/live/ 에서 서비스됩니다.
 
-사용자가 직접 UI를 원하는 대로 커스터마이징 가능하며, UI 설정 파일을 내보내고 불러올 수 있습니다.
+![image](https://github.com/luftaquila/monolith/assets/17094868/2a3ce45e-7c4f-48d6-90b2-977c45cd4244)
 
 <br>
 
