@@ -16,7 +16,7 @@ https://monolith.luftaquila.io/live/ 에서 서비스됩니다.
 
 차량 ID와 key는 여러 명이 공통으로 사용하는 TMA-2 서버에서 각 팀을 구분하기 위한 용도입니다.
 
-확인을 누르면 페이지가 새로고침되고 설정이 반영됩니다.
+ID와 key를 입력하고 확인을 누르면 페이지가 새로고침되고 설정이 반영됩니다.
 
 ![image](https://github.com/luftaquila/monolith/assets/17094868/d9d91bb7-99cc-4235-a75a-6b1ad751e486)
 
