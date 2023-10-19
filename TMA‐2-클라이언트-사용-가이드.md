@@ -18,29 +18,107 @@ https://monolith.luftaquila.io/live/ 에서 서비스됩니다.
 
 ID와 key를 입력하고 확인을 누르면 페이지가 새로고침되고 설정이 반영됩니다.
 
-![image](https://github.com/luftaquila/monolith/assets/17094868/d9d91bb7-99cc-4235-a75a-6b1ad751e486)
+![image](https://github.com/luftaquila/monolith/assets/17094868/eb508ea6-bd8b-4a27-ab5c-a1490a806503)
 
 * 설정한 차량 ID와 key는 해당 브라우저에 저장됩니다. 다른 브라우저로 페이지에 접속하면 다시 설정해야 합니다.
 
 <br>
 
 # 2. UI 설정
-각 사용자는 자신의 필요에 따라 직접 UI를 구성할 수 있습니다.
-
-`UI 설정` 버튼을 누르면 설정 창이 표시됩니다.
+`UI 설정` 버튼을 누르면 UI 설정 창이 표시됩니다.
 
 UI는 여러 데이터를 묶는 데이터그룹과, 데이터그룹에 속한 데이터로 구성됩니다.
 
 ## 2-1. 데이터그룹
+![image](https://github.com/luftaquila/monolith/assets/17094868/841f93ee-ab98-4a83-aebd-15c905bd53ca)
+
+`데이터 그룹 추가` 버튼을 누르면 데이터그룹이 추가됩니다.
+
+![image](https://github.com/luftaquila/monolith/assets/17094868/a2e1a7c8-ca32-4c7e-9b49-0020ad179485)
+
+데이터그룹은 이름과 아이콘, 그리고 포함하고 있는 데이터로 이루어집니다.
+
+이름을 입력하고, 필요하다면 아이콘을 선택합니다. 옆의 `검색` 버튼을 눌러 사용 가능한 아이콘 이름을 검색할 수 있습니다.
+
+`데이터 추가` 버튼을 누르면 데이터그룹에 데이터를 추가합니다.
 
 <br>
 
 ## 2-2. 데이터
+![image](https://github.com/luftaquila/monolith/assets/17094868/359c3c3e-e037-4a81-aa1d-09d9239e9a4c)
 
-### 디스플레이 종류
+데이터는 다음과 같은 속성들을 가지고 있습니다.
 
-### 데이터 종류
+* 이름
+* 아이콘
+* 디스플레이 타입
+* 데이터 소스
+* 데이터 배율
+* 데이터 단위
 
+데이터그룹과 같이 이름과 아이콘을 설정하고, 디스플레이 타입을 선택합니다.
+
+### 디스플레이 타입
+TMA-2 클라이언트는 4가지 디스플레이 타입을 지원합니다.
+
+#### 1. *digital*
+데이터 소스의 값이 0이라면 `OFF`, 0이 아니라면 `ON`을 표시하는 가장 단순한 디스플레이입니다.
+
+![image](https://github.com/luftaquila/monolith/assets/17094868/df86dfd0-21c6-42a5-bdb3-bda8a2996459)
+
+데이터 배율과 데이터 단위 설정을 지원하지 않습니다.
+
+#### 2. *value*
+데이터 소스의 값을 그대로 보여주는 디스플레이입니다.
+
+![image](https://github.com/luftaquila/monolith/assets/17094868/6627e39d-ccae-4fe9-acf5-8c73e9ea2152)
+
+데이터 소스의 값에 배율을 곱한 값을 보여줍니다. 데이터 단위는 표시되는 값 우측에 작게 표시됩니다.
+
+#### 3. *graph*
+데이터 소스의 값과 함께 최근 1분간 그래프를 보여주는 디스플레이입니다.
+
+![image](https://github.com/luftaquila/monolith/assets/17094868/24776d4e-e2c7-41ce-8fba-18a44c40cad6)
+
+#### 4. *gps*
+차량의 실시간 위치를 지도에서 보여주는 디스플레이입니다.
+
+![image](https://github.com/luftaquila/monolith/assets/17094868/c9595bb1-387c-452a-bcc7-d2467178a2a7)
+
+데이터 소스, 배율, 단위 설정을 지원하지 않습니다.
+
+자동으로 `GPS / lat`과 `GPS / lon` 값을 이용해 차량의 위치를 표시합니다.
+
+<br>
+
+### 데이터 소스
+데이터 소스는 일반 데이터 소스와 CAN 데이터 소스로 구분됩니다.
+
+#### 일반 데이터 소스
+CAN 트래픽을 제외한 나머지는 모두 일반 데이터로 분류됩니다.
+
+![image](https://github.com/luftaquila/monolith/assets/17094868/f9db15d8-102e-4adb-bbec-ee7314f3e9b7)
+
+설정 도구에서 `일반` 을 선택한 후, 아래 드롭다운 메뉴에서 소스를 선택합니다.
+
+#### CAN 데이터 소스
+8 byte로 구성된 하나의 CAN 메시지는 다음 예시처럼 대개 여러 정보를 포함하고 있습니다.
+
+<img src='https://github.com/luftaquila/monolith/assets/17094868/4752460d-9c72-4505-8cbf-20cc41c9ce88' width='600px'>
+
+CAN 메시지에서 특정 부분만을 분리해 데이터로 표시할 수 있습니다.
+
+![image](https://github.com/luftaquila/monolith/assets/17094868/a7ec81b6-f1b9-4455-815d-37fff3d3a229)
+
+* **CAN ID**: CAN 메시지 ID를 설정합니다.
+* **데이터 기본 단위**: CAN 메시지를 바이트 단위로 분리할 것인지, 비트 단위로 분리할 것인지 선택합니다.
+  * Byte 단위 분리
+    * Endian: 표시할 데이터가 CAN 메시지에 저장된 방식(엔디언)을 지정합니다.
+    * Byte #: 표시할 데이터를 가지고 있는 시작과 끝 바이트 번호를 지정합니다.
+  * Bit 단위 분리
+    * Bit #: 표시할 데이터를 가지고 있는 시작과 끝 비트 번호를 지정합니다.
+
+> Bit 단위 분리 기능은 아직 지원하지 않습니다. ([#7](https://github.com/luftaquila/monolith/issues/7))
 <br>
 
 ## 2-3. UI export/import
