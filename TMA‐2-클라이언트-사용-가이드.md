@@ -124,10 +124,16 @@ UI 설정 또한 브라우저에 저장됩니다. 다른 브라우저를 사용�
 
 `UI 설정 내보내기` 버튼을 누르면 현재 설정된 UI가 `ui_config.json` 파일로 다운로드됩니다.
 
-`UI 설정 불러오기` 버튼을 누르면 파일 업로드 팝업이 표시됩니다. 내보냈던 `ui_config.json` 파일을 선택하고 확인 버튼을 누르면, 해당 UI가 그대로 적용됩니다.
+`UI 설정 불러오기` 버튼을 누르면 파일 업로드 팝업이 표시됩니다.
+
+![image](https://github.com/luftaquila/monolith/assets/17094868/e503a9c9-1bd1-4d8f-a429-70d9c1d9be24)
+
+내보냈던 `ui_config.json` 파일을 선택하고 확인 버튼을 누르면, 해당 UI가 그대로 적용됩니다.
+
+아래 샘플 UI 설정을 복사해 `ui_config.json` 파일로 저장하고 불러오면 미리 설정된 샘플 UI가 적용됩니다.
 
 <details>
-<summary> ui_config.json 예시</summary>
+<summary>샘플 ui_config.json</summary>
 
 ```json
 [
