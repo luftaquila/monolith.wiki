@@ -181,7 +181,7 @@ TMA-1의 최대 공급 전압은 28V이나, 26.4V를 초과하는 전원 전압�
 
 * Model: Molex Mini-Fit Jr. 5569-24A
 * Mate: Molex Mini-Fit Jr. 5557-24R
-* Terminal: Molex 5556T
+* Mate Terminal: Molex 5556T
 
 <img src='https://github.com/luftaquila/monolith/assets/17094868/3e62f3f1-1a9a-41de-8a18-ce63da74c93a' width='500px'>
 <br>
