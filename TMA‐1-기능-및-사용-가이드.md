@@ -6,9 +6,10 @@
 |Power Consumption||||W|
 |DIN input Voltage|||50|V|
 |AIN Input Voltage|||*|V|
-|PIN Input Voltage|**||36|V|
+|PIN Input Voltage||**|36|V|
 
-\* specified by 
+\* Specified by resistors in ANALOG section<br>
+\*\* Specified by resistors in PULSE section
 
 ESP32의 C타입 USB 단자를 통해서도 TMA-1 전체에 전원을 공급할 수 있습니다.
 
