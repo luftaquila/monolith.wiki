@@ -21,11 +21,11 @@ TMA-1 설정 도구는 최초 1회에 한하여 약 1.2GB를 인터넷에서 다
 
 # 1. Installation
 1. [릴리즈 페이지](https://github.com/luftaquila/monolith/releases)에서 monolith 최신 버전을 다운로드하고 압축을 해제합니다.
-1. *monolith* 디렉토리를 C드라이브 아래로 옮깁니다. (`C:\monolith`)
+1. ***monolith* 디렉토리를 C 드라이브 바로 아래로 옮깁니다.** (`C:\monolith`)
 1. *builder* 디렉토리의 `requirements.bat` 을 실행해 dependency를 설치합니다.
 1. `run.bat` 을 실행해 설정 도구를 실행합니다. 또는 같은 경로에서 `python main.py` 명령을 실행합니다.
 
-모노리스의 설치 경로가 길면 ESP32 펌웨어 빌드 중 오류가 발생합니다. C드라이브 아래에 monolith 디렉토리를 두는 것을 권장합니다.
+* 모노리스 설치 경로가 길면 ESP32 펌웨어 빌드 중 오류가 발생합니다.
 
 <br>
 
