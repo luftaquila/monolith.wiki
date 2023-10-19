@@ -14,7 +14,7 @@
 
 This is a usage guide to the Monolith TMA-1, TMA-2 and TMA-3.
 
-If you have any problems or questions while using it, you can post it as a Q&A in the [Discussions](https://github.com/luftaquila/monolith/discussions) tab.
+If you have any problems or questions while using monolith, you can post it as a Q&A in the [Discussions](https://github.com/luftaquila/monolith/discussions) tab.
 
  1. [[EN] TMA‐1 Features and Usage Guide](https://github.com/luftaquila/monolith/wiki/%5BEN%5D-TMA%E2%80%901-Features-and-Usage-Guide)
  2. [[EN] TMA‐1 DIY Guide](https://github.com/luftaquila/monolith/wiki/%5BEN%5D-TMA%E2%80%901-DIY-Guide)
