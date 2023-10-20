@@ -40,8 +40,11 @@ Type "help", "copyright", "credits" or "license" for more information.
 1. [릴리즈](https://github.com/luftaquila/monolith/releases/latest)에서 monolith 인스톨러를 다운로드하고 압축을 해제합니다.
 1. 압축 폴더 내의 `install.bat` 을 실행합니다.
 1. 다음과 같은 경고창이 나오면 <u>추가 정보</u>를 클릭한 다음 `실행` 을 누릅니다.<br><br><img src='https://github.com/luftaquila/monolith/assets/17094868/416c53d4-b663-4140-bb37-4c69f5f59958' width='400px'>
+1. 잠시 기다리면 인스톨러가 모노리스를 *C:/monolith* 경로에 설치합니다. *done!* 메시지가 출력되면 설치가 완료된 것입니다.
 1. 파일 탐색기를 열어 *C:/monolith/builder* 경로로 이동합니다.
-1. `run.bat` 을 실행해 설정 도구를 실행합니다. 또는 같은 경로에서 `python main.py` 명령을 실행합니다.
+1. `requirements.bat` 을 실행해 파이썬 라이브러리를 설치합니다. 또는 같은 경로에서 `python -m pip install -r ./config/requirements.txt` 명령을 실행합니다.
+
+설치가 완료되었다면 `run.bat` 을 실행해 설정 도구를 실행합니다. 또는 같은 경로에서 `python main.py` 명령을 실행합니다.
 
 <br>
 
