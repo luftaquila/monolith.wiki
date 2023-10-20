@@ -12,9 +12,11 @@ TMA-1 데이터로거의 기능을 활성화/비활성화하여 펌웨어를 빌
 TMA-1 설정 도구는 최초 1회에 한하여 약 1.2GB를 인터넷에서 다운로드하며, 최소 5.2GB의 저장 공간이 필요합니다.
 
 ## 파이썬 설치
-TMA-1 설정 도구는 파이썬으로 작성되어 있습니다. 파이썬이 설치되어 있지 않다면 [다운로드](https://www.python.org/downloads/)하고 설치합니다.
+TMA-1 설정 도구는 파이썬으로 작성되어 있습니다. 파이썬이 설치되어 있지 않다면 [다운로드](https://www.python.org/ftp/python/3.11.6/python-3.11.6-amd64.exe)하고 설치합니다.
 
-<img src='https://github.com/luftaquila/monolith/assets/17094868/8d2c6501-a762-48e8-a458-1745ee37b496' width='700px'>
+* Python 3.12 버전은 Kivy 문제로 사용할 수 없습니다. 3.11 이하 버전을 사용해야 합니다.
+
+<img src='https://github.com/luftaquila/monolith/assets/17094868/2884b9e7-4370-448d-94b7-aeca6da49512' width='700px'>
 
 * **설치 시 반드시 아래 *Add python.exe to PATH* 옵션이 체크된 상태로 설치해야 합니다.**
 
