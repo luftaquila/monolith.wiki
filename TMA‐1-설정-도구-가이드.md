@@ -14,7 +14,7 @@ TMA-1 설정 도구는 최초 1회에 한하여 약 1.2GB를 인터넷에서 다
 ## 파이썬 설치
 TMA-1 설정 도구는 파이썬으로 작성되어 있습니다. 파이썬이 설치되어 있지 않다면 [다운로드](https://www.python.org/ftp/python/3.11.6/python-3.11.6-amd64.exe)하고 설치합니다.
 
-* Python 3.12 버전은 Kivy 문제로 사용할 수 없습니다. 3.11 이하 버전을 사용해야 합니다.
+* Python 3.12는 Kivy 문제로 사용할 수 없습니다. 3.11 이하 버전을 사용해야 합니다.
 
 <img src='https://github.com/luftaquila/monolith/assets/17094868/2884b9e7-4370-448d-94b7-aeca6da49512' width='700px'>
 
