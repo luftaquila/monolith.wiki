@@ -31,6 +31,7 @@ cd monolith
 * <YOUR_MONOLITH_PORT><br>TMA-2 서버가 실행되는 포트 주소입니다. `server/config.json` 과 함께 임의의 값으로 동일하게 설정해 줍니다.
 * <YOUR_MONOLITH_PATH><br>monolith 저장소 경로입니다.
 
+### SSL/TLS 설정
 도메인 TLS 인증서를 발급받고 <YOUR_SSL_CERTIFICATES> 자리에 `ssl_certificate`, `ssl_certificate_key`, `ssl_trusted_certificate` 등 필요한 SSL 설정값들을 입력합니다. [Configuring HTTPS servers](https://nginx.org/en/docs/http/configuring_https_servers.html) 를 참고합니다.
 
 다 설정했다면 파일을 NGINX 설정 파일 경로로 옮기고 NGINX를 재시작합니다.
@@ -47,11 +48,14 @@ sudo systemctl restart nginx
 `monolith/server` 경로에서 `npm install` 명령을 실행해 NPM 모듈들을 설치합니다.
 
 ### 채널 설정
-다음으로 `monolith/server/config.json` 파일의 `channels` 값을 설정합니다.
+`monolith/server/config.json` 파일의 `channels` 값을 설정합니다.
 
 이 목록에 등록된 채널 name과 key를 가진 TMA-1과 클라이언트만 서버에 접속할 수 있습니다.
 
 채널 key는 단순 검증을 위해 사용하는 값으로, secret이 아닙니다. 통신 전체에서 평문으로 처리됩니다.
+
+### 포트 설정
+`monolith/server/config.json` 파일의 `port` 값을 <YOUR_MONOLITH_PORT> 에서 앞서 nginx에서 설정했던 값으로 변경합니다.
 
 ### Linux 서비스 등록
 다음 명령을 실행해 모노리스 서비스를 등록하고 실행합니다.
