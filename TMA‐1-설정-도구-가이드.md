@@ -18,7 +18,6 @@ TMA-1 설정 도구는 최초 1회에 한하여 약 1.2GB를 인터넷에서 다
 > 인스톨러는 릴리즈 페이지의 `monolith-<version>.zip` 파일을 다운받아 *C:/monolith* 경로에 압축을 푸는 작업만을 수행합니다.
 > * 인스톨러가 관리자 권한을 요구하는 것은 최상위 디렉터리(C:/)에 새 디렉터리를 생성하기 위함입니다.
 > * 모노리스가 *C:/monolith*에 설치되는 것은 경로가 길면 ESP32 펌웨어 빌드가 실패하기 때문입니다. ([Command-line string limitation](https://learn.microsoft.com/en-US/troubleshoot/windows-client/shell-experience/command-line-string-limitation))
-> * 원한다면 인스톨러 없이 수동으로 동일한 작업을 수행해도 됩니다.
 
 
 # 2. Run
