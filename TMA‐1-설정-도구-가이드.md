@@ -7,8 +7,7 @@ TMA-1 설정 도구는 최초 1회에 한하여 약 1.2GB를 인터넷에서 다
 
 # 1. Install
 >  보안 경고는 모노리스 실행 파일이 [pyinstaller](https://github.com/pyinstaller/pyinstaller)로 패키징된 파이썬 스크립트이기 때문에 발생합니다. ([관련 이슈](https://github.com/pyinstaller/pyinstaller/issues/6754))
-> * 인스톨러는 릴리즈 페이지의 `monolith-<version>.zip` 을 다운받아 *C:/monolith* 에 압축을 푸는 작업만을 수행합니다.
-> * 인스톨러의 관리자 권한은 C:/ 경로에 새 디렉터리를 생성하는데 사용됩니다.
+> * 인스톨러는 릴리즈 페이지의 `monolith-<version>.zip` 을 다운받아 *C:/monolith* 에 압축을 푸는 작업을 수행하며, 관리자 권한은 C:/ 경로에 새 디렉터리를 생성하는데 사용됩니다.
 > * 모노리스가 *C:/monolith*에 설치되는 것은 경로가 길면 ESP32 펌웨어 빌드가 실패하기 때문입니다. ([Windows Command-line string limitation](https://learn.microsoft.com/en-US/troubleshoot/windows-client/shell-experience/command-line-string-limitation))
 
 1. [다운로드](https://github.com/luftaquila/monolith/releases/latest) 페이지에서 최신 monolith 설치 파일(`monolith-installer-<version>.exe`)을 다운로드합니다.
