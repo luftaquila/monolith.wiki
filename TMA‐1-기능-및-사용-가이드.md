@@ -97,7 +97,7 @@ CAN 2.0A(standard)는 11개, CAN 2.0B(extended format)는 29개 비트를 사용
 
 한편, TMA-1은 [로그 프로토콜](https://github.com/luftaquila/monolith/wiki/%EB%A1%9C%EA%B7%B8-%ED%94%84%EB%A1%9C%ED%86%A0%EC%BD%9C) 규격상 CAN ID를 저장하는 key 필드에 8개 비트만 사용할 수 있습니다.
 
-따라서, 모든 CAN 메시지는 ID를 `0xFF`와 AND 연산한 하위 8개 비트만 로그에 KEY로 기록됩니다.
+따라서, 모든 CAN 메시지는 ID의 하위 8개 비트만 로그에 key 값으로 기록됩니다.
 
 즉 `0b11110000(0xF0)`과 `0b11011110000(0x6F0)`은 로그에서 동일한 메시지 ID로 취급되며, 로그의 key 필드에 `0xF0`이 저장됩니다.
 
