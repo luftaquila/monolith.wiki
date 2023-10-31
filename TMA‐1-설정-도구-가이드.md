@@ -2,56 +2,27 @@ TMA-1 데이터로거의 기능을 활성화/비활성화하여 펌웨어를 빌
 
 펌웨어 작업 중에는 GUI가 응답없음 상태가 됩니다. 콘솔 출력 메시지를 보면서 기다리면 돌아옵니다.
 
+# 0. Prerequisites
+TMA-1 설정 도구는 최초 1회에 한하여 약 1.2GB를 인터넷에서 다운로드하며, 최소 5.5GB의 저장 공간이 필요합니다.
+
+# 1. Installation
+1. [다운로드](https://github.com/luftaquila/monolith/releases/latest) 페이지에서 최신 monolith 설치 파일(`monolith-installer-v*.exe`)을 다운로드합니다.
+1. 설치 파일 다운로드 및 실행 시 다음과 같은 경고가 표시됩니다.
+    * Chrome SafeBrowsing<br><img src='https://github.com/luftaquila/monolith/assets/17094868/9af8b224-8e4b-4e12-a723-91652322092c' width='400px'><br>*삭제* 옆의 `▸` 버튼을 클릭한 다음 `계속 다운로드`를 누릅니다.<br><br>
+    * Windows Defender SmartScreen<br><img src='https://github.com/luftaquila/monolith/assets/17094868/416c53d4-b663-4140-bb37-4c69f5f59958' width='400px'><br><u>추가 정보</u>를 클릭한 다음 `실행` 을 누릅니다.<br><br>
+    * 기타 백신 프로그램<br>다운로드한 설치 파일을 백신에서 실행 허용합니다.<br><br>
+1. 잠시 기다리면 인스톨러가 모노리스를 *C:/monolith* 경로에 설치합니다. *Installation complete!* 메시지가 출력되면 창을 닫습니다.
+1. 파일 탐색기를 열어 *C:/monolith/builder* 경로로 이동합니다.
+1. `main.exe` 파일을 실행해 TMA-1 설정 도구를 실행합니다.
+
 <br>
 
 <img src='https://github.com/luftaquila/monolith/assets/17094868/2350a23e-c4a7-4766-830a-d4313ee9fbee' width='700px'>
 
 <br>
 
-# 0. Prerequisites
-TMA-1 설정 도구는 최초 1회에 한하여 약 1.2GB를 인터넷에서 다운로드하며, 최소 5.2GB의 저장 공간이 필요합니다.
-
-## 파이썬 설치
-TMA-1 설정 도구는 파이썬으로 작성되어 있습니다. 파이썬이 설치되어 있지 않다면 [다운로드](https://www.python.org/ftp/python/3.11.6/python-3.11.6-amd64.exe)하고 설치합니다.
-
-* Python 3.12는 Kivy 문제로 사용할 수 없습니다. 3.11 이하 버전을 사용해야 합니다.
-
-<img src='https://github.com/luftaquila/monolith/assets/17094868/2884b9e7-4370-448d-94b7-aeca6da49512' width='700px'>
-
-* **설치 시 반드시 아래 *Add python.exe to PATH* 옵션이 체크된 상태로 설치해야 합니다.**
-
-파이썬 설치가 완료되었다면 다음 *1. Installation* 단계로 넘어갑니다.
-
-## 파이썬 설치 확인
-
-파이썬이 제대로 설치되었는지 확인하려면 `윈도우 + R`을 누르고 `cmd` 를 입력한 다음, `python` 을 입력합니다.
-
-다음과 비슷하게 출력되는지 확인합니다.
-
-```
-Python 3.11.3 (tags/v3.11.3:f3909b8, Apr  4 2023, 23:49:59) [MSC v.1934 64 bit (AMD64)] on win32
-Type "help", "copyright", "credits" or "license" for more information.
->>>
-```
-
-그렇지 않다면, 파이썬을 제거하고 *Add python.exe to PATH* 옵션을 체크하여 파이썬을 다시 설치합니다.
-
-<br>
-
-# 1. Installation
-1. [릴리즈](https://github.com/luftaquila/monolith/releases/latest)에서 monolith 인스톨러를 다운로드하고 압축을 해제합니다.
-1. 압축 폴더 내의 `install.bat` 을 실행합니다.
-1. 다음과 같은 경고창이 나오면 <u>추가 정보</u>를 클릭한 다음 `실행` 을 누릅니다.<br><br><img src='https://github.com/luftaquila/monolith/assets/17094868/416c53d4-b663-4140-bb37-4c69f5f59958' width='400px'>
-1. 잠시 기다리면 인스톨러가 모노리스를 *C:/monolith* 경로에 설치합니다. *done!* 메시지가 출력되면 설치가 완료된 것입니다.
-1. 파일 탐색기를 열어 *C:/monolith/builder* 경로로 이동합니다.
-1. `requirements.bat` 을 실행해 파이썬 라이브러리를 설치합니다. 또는 같은 경로에서 `python -m pip install -r ./config/requirements.txt` 명령을 실행합니다.
-
-설치가 완료되었다면 `run.bat` 을 실행해 설정 도구를 실행합니다. 또는 같은 경로에서 `python main.py` 명령을 실행합니다.
-
-<br>
-
 # 2. STM32
-TMA-1의 주요 기능은 모두 STM32F4 개발보드가 담당합니다. 펌웨어를 업로드해야 정상적으로 작동합니다.
+TMA-1의 주요 기능은 모두 STM32F4 개발보드가 담당합니다. 보드에 펌웨어를 업로드해야 정상적으로 작동합니다.
 
 ## Options
 [TMA‐1 기능 및 사용 가이드](https://github.com/luftaquila/monolith/wiki/TMA%E2%80%901-%EA%B8%B0%EB%8A%A5-%EB%B0%8F-%EC%82%AC%EC%9A%A9-%EA%B0%80%EC%9D%B4%EB%93%9C)를 참고하여 사용할 기능을 활성화합니다.
