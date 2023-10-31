@@ -12,7 +12,7 @@ TMA-1 설정 도구는 최초 1회에 한하여 약 1.2GB를 인터넷에서 다
 > * 모노리스가 *C:/monolith*에 설치되는 것은 경로가 길면 ESP32 펌웨어 빌드가 실패하기 때문입니다. ([Windows Command-line string limitation](https://learn.microsoft.com/en-US/troubleshoot/windows-client/shell-experience/command-line-string-limitation))
 
 1. [다운로드](https://github.com/luftaquila/monolith/releases/latest) 페이지에서 최신 monolith 설치 파일(`monolith-installer-<version>.exe`)을 다운로드합니다.
-1. 설치 파일을 다운로드하거나 실행하면 다음과 같은 경고가 표시됩니다.
+1. 설치 파일을 다운로드하거나 실행하면 다음과 같은 보안 경고가 표시됩니다.
     * Chrome SafeBrowsing<br><img src='https://github.com/luftaquila/monolith/assets/17094868/9af8b224-8e4b-4e12-a723-91652322092c' width='400px'><br>*삭제* 옆의 `▸` 버튼을 클릭한 다음 `계속 다운로드`를 누릅니다.<br><br>
     * Windows Defender SmartScreen<br><img src='https://github.com/luftaquila/monolith/assets/17094868/416c53d4-b663-4140-bb37-4c69f5f59958' width='400px'><br><u>추가 정보</u>를 클릭한 다음 `실행` 을 누릅니다.<br><br>
     * 기타 백신 프로그램<br>다운로드한 설치 파일을 백신에서 실행 허용합니다.<br><br>
