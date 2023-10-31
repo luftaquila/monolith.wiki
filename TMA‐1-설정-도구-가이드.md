@@ -8,7 +8,7 @@ TMA-1 설정 도구는 최초 1회에 한하여 약 1.2GB를 인터넷에서 다
 # 1. Installation
 1. [다운로드](https://github.com/luftaquila/monolith/releases/latest) 페이지에서 최신 monolith 설치 파일(`monolith-installer-<version>.exe`)을 다운로드합니다.
 1. 설치 파일 다운로드 및 실행 시 다음과 같은 경고가 표시됩니다.
-    * 보안 경고가 표시되는 것은 모노리스 실행 파일이 [pyinstaller](https://github.com/pyinstaller/pyinstaller)로 패키징된 파이썬 스크립트이기 때문입니다. ([관련 이슈](https://github.com/pyinstaller/pyinstaller/issues/6754))<br>모노리스 실행 파일은 [Github Actions Workflow](https://github.com/luftaquila/monolith/actions)에 의해 소스에서 빌드되어 배포되며 안전합니다.
+    * 보안 경고가 표시되는 것은 모노리스 실행 파일이 [pyinstaller](https://github.com/pyinstaller/pyinstaller)로 패키징된 파이썬 스크립트이기 때문입니다. ([관련 이슈](https://github.com/pyinstaller/pyinstaller/issues/6754))<br>모노리스의 모든 실행 파일은 [Github Actions Workflow](https://github.com/luftaquila/monolith/actions)에 의해 소스에서 빌드되어 배포되며 안전합니다.
     * Chrome SafeBrowsing<br><img src='https://github.com/luftaquila/monolith/assets/17094868/9af8b224-8e4b-4e12-a723-91652322092c' width='400px'><br>*삭제* 옆의 `▸` 버튼을 클릭한 다음 `계속 다운로드`를 누릅니다.<br><br>
     * Windows Defender SmartScreen<br><img src='https://github.com/luftaquila/monolith/assets/17094868/416c53d4-b663-4140-bb37-4c69f5f59958' width='400px'><br><u>추가 정보</u>를 클릭한 다음 `실행` 을 누릅니다.<br><br>
     * 기타 백신 프로그램<br>다운로드한 설치 파일을 백신에서 실행 허용합니다.<br><br>
