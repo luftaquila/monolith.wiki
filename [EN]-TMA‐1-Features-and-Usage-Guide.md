@@ -34,7 +34,7 @@ To convert binary format logs into human-readable files according to the [log pr
 
 <br>
 
-## 1-2. RTC Real-Time Tracking
+## 1-2. RTC Time Tracking
 TMA-1 datalogger can store actual time information using the RTC(Real-Time Clock), even when the powered off.
 
 The small coin battery on the STM32 development board powers the RTC clock. If you remove the battery, the time will be reset to May 12, 2023, 00:00:00.
