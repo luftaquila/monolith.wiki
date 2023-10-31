@@ -11,7 +11,7 @@
 \* Specified by resistors in ANALOG section<br>
 \*\* Specified by resistors in PULSE section
 
-Type C USB of ESP32 can also power the entire TMA-1 unit. If the device malfunctions while powered by the Type C USB, it means the power is insufficient. Power the device via VIN connector instead.
+Type C USB of the ESP32 can also power the entire TMA-1 unit. If the device malfunctions while powered by the Type C USB, it means the power is insufficient. Power the device via VIN connector instead.
 
 ## Mechanical Characteristics
 <img src='https://github.com/luftaquila/monolith/assets/17094868/0893c5a5-b3e7-49ed-b4df-6bdedbebff38' width='700px'>
