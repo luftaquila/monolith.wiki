@@ -5,25 +5,30 @@ TMA-1 데이터로거의 기능을 활성화/비활성화하여 펌웨어를 빌
 # 0. Prerequisites
 TMA-1 설정 도구는 최초 1회에 한하여 약 1.2GB를 인터넷에서 다운로드하며, 최소 5.5GB의 저장 공간이 필요합니다.
 
-# 1. Installation
+# 1. Install
 1. [다운로드](https://github.com/luftaquila/monolith/releases/latest) 페이지에서 최신 monolith 설치 파일(`monolith-installer-<version>.exe`)을 다운로드합니다.
-1. 설치 파일 다운로드 및 실행 시 다음과 같은 경고가 표시됩니다.
+1. 설치 파일을 다운로드하거나 실행하면 다음과 같은 경고가 표시됩니다.
     * 보안 경고가 표시되는 것은 모노리스 실행 파일이 [pyinstaller](https://github.com/pyinstaller/pyinstaller)로 패키징된 파이썬 스크립트이기 때문입니다. ([관련 이슈](https://github.com/pyinstaller/pyinstaller/issues/6754))<br>모노리스의 모든 실행 파일은 [Github Actions Workflow](https://github.com/luftaquila/monolith/actions)에 의해 자동으로 소스에서 빌드되어 배포되며 안전합니다.
     * Chrome SafeBrowsing<br><img src='https://github.com/luftaquila/monolith/assets/17094868/9af8b224-8e4b-4e12-a723-91652322092c' width='400px'><br>*삭제* 옆의 `▸` 버튼을 클릭한 다음 `계속 다운로드`를 누릅니다.<br><br>
     * Windows Defender SmartScreen<br><img src='https://github.com/luftaquila/monolith/assets/17094868/416c53d4-b663-4140-bb37-4c69f5f59958' width='400px'><br><u>추가 정보</u>를 클릭한 다음 `실행` 을 누릅니다.<br><br>
     * 기타 백신 프로그램<br>다운로드한 설치 파일을 백신에서 실행 허용합니다.<br><br>
 1. 설치 파일을 실행하고 잠시 기다리면 *C:/monolith* 경로에 모노리스를 설치합니다.
 1. *Installation complete!* 메시지가 출력되면 인스톨러를 닫습니다.
+
+# 2. Run
 1. 파일 탐색기를 열어 *C:/monolith/builder* 경로로 이동합니다.
 1. `main.exe` 파일을 실행해 TMA-1 설정 도구를 실행합니다.
-
-<br>
 
 <img src='https://github.com/luftaquila/monolith/assets/17094868/2350a23e-c4a7-4766-830a-d4313ee9fbee' width='700px'>
 
 <br>
 
-# 2. STM32
+# 3. Uninstall
+1. *C:/monolith* 디렉터리를 삭제합니다.
+
+<br>
+
+# 4. STM32
 TMA-1의 주요 기능은 모두 STM32F4 개발보드가 담당합니다. 보드에 펌웨어를 업로드해야 정상적으로 작동합니다.
 
 ## Options
@@ -70,7 +75,7 @@ TMA-1의 RTC 시계를 수동으로 컴퓨터와 동기화합니다.
 
 <br>
 
-# 3. ESP32
+# 5. ESP32
 텔레메트리 기능을 사용하려면 ESP32에도 펌웨어를 업로드해야 합니다.
 
 ## Options
