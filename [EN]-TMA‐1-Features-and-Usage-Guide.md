@@ -11,7 +11,7 @@
 \* Specified by resistors in ANALOG section<br>
 \*\* Specified by resistors in PULSE section
 
-Type C USB of the ESP32 can also power the entire TMA-1 unit. If the device malfunctions while powered by the Type C USB, it means the power is insufficient. Power the device via VIN connector instead.
+Type-C USB of the ESP32 can also power the entire TMA-1 unit. If the device malfunctions while powered by the USB, it means the power is insufficient. Power the device via VIN connector instead.
 
 ## Mechanical Characteristics
 <img src='https://github.com/luftaquila/monolith/assets/17094868/0893c5a5-b3e7-49ed-b4df-6bdedbebff38' width='700px'>
@@ -21,7 +21,7 @@ Type C USB of the ESP32 can also power the entire TMA-1 unit. If the device malf
 
 # 1. Features
 ## 1-1. SD Card
-TMA-1 datalogger can record all logs on a Micro SD card. The SD card slot is at the STM32F4 development board.
+TMA-1 datalogger can record all logs to the Micro SD card. The SD card slot is at the STM32F4 development board.
 
 <img src='https://github.com/luftaquila/monolith/assets/17094868/a9211c7f-8b50-46db-afc1-8eb6c070dc79' width='500px'>
 
