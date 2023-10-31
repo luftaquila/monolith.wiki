@@ -12,7 +12,7 @@ TMA-1 설정 도구는 최초 1회에 한하여 약 1.2GB를 인터넷에서 다
     * Windows Defender SmartScreen<br><img src='https://github.com/luftaquila/monolith/assets/17094868/416c53d4-b663-4140-bb37-4c69f5f59958' width='400px'><br><u>추가 정보</u>를 클릭한 다음 `실행` 을 누릅니다.<br><br>
     * 기타 백신 프로그램<br>다운로드한 설치 파일을 백신에서 실행 허용합니다.<br><br>
 1. 잠시 기다리면 인스톨러가 모노리스를 *C:/monolith* 경로에 설치합니다.
-1. *Installation complete!* 메시지가 출력되면 창을 닫습니다.
+1. *Installation complete!* 메시지가 출력되면 인스톨러를 닫습니다.
 1. 파일 탐색기를 열어 *C:/monolith/builder* 경로로 이동합니다.
 1. `main.exe` 파일을 실행해 TMA-1 설정 도구를 실행합니다.
 
