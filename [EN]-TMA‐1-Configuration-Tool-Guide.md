@@ -3,7 +3,7 @@ This is a GUI tool for enabling/disabling the features of the TMA-1 and building
 During firmware operations, the GUI may become unresponsive.
 
 # 0. Prerequisites
-TMA-1 Configuration Tool requires at least 5.5GB storage space and will download about 1.2GB from the Internet for the first run.
+TMA-1 Configuration Tool requires at least 5.5GB of free disk space and will download about 1.2GB from the Internet for the first run.
 
 # 1. Install
 > The security warnings are due to the [pyinstaller](https://github.com/pyinstaller/pyinstaller), which the monolith is using to pack the Python scripts into the executable. ([Related Issue](https://github.com/pyinstaller/pyinstaller/issues/6754))
