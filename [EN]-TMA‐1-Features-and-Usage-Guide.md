@@ -82,102 +82,99 @@ Therefore, if there is another node on the I2C bus listening to the general call
 
 <br>
 
-## 1-5. CAN 트래픽 모니터링
-CAN 통신 버스의 모든 트래픽을 모니터링합니다. PCB의 CAN 영역에 부품을 장착해야 사용할 수 있습니다.
+## 1-5. CAN Traffic Monitoring
+Monitors all traffic on the CAN communication bus. Components in the PCB's CAN area are required for this feature.
 
-125 kbit/s, 250 kbit/s, 500 kbit/s, 1 Mbit/s 의 CAN baud rate를 지원합니다.
+Supports CAN baud rates of 125 kbit/s, 250 kbit/s, 500 kbit/s, and 1 Mbit/s.
 
-* CAN 버스 에러를 감지하면 보드의 `CAN` LED가 꺼집니다.
-* TMA-1 설정 도구의 *Datalogging - Sensors - CAN* 옵션을 켜야 활성화됩니다.
-* CAN baud rate는 TMA-1 설정 도구에서 설정할 수 있습니다.
+- The `CAN` LED on the board turns off when CAN bus errors are detected.
+- To activate this feature, you need to enable the *Datalogging - Sensors - CAN* option in the TMA-1 Configuration Tool.
+- CAN baud rate can be configured using the TMA-1 Configuration Tool.
 
 ### CAN Message
-CAN 2.0A(standard)는 11개, CAN 2.0B(extended format)는 29개 비트를 사용하여 CAN 메시지 ID를 표현합니다.
+CAN 2.0A (standard) uses 11 bits, and CAN 2.0B (extended format) uses 29 bits to represent CAN message IDs.
 
-한편, TMA-1은 [로그 프로토콜](https://github.com/luftaquila/monolith/wiki/%EB%A1%9C%EA%B7%B8-%ED%94%84%EB%A1%9C%ED%86%A0%EC%BD%9C) 규격상 CAN ID를 저장하는 key 필드에 8개 비트만 사용할 수 있습니다.
+However, according to the [log protocol](https://github.com/luftaquila/monolith/wiki/%5BEN%5D-Log-Protocol) specification, TMA-1 can only use 8 bits in the key field to store CAN IDs.
 
-따라서, 모든 CAN 메시지는 ID를 `0xFF`와 AND 연산한 하위 8개 비트만 로그에 KEY로 기록됩니다.
+As a result, all CAN messages are recorded in the log with only the lower 8 bits of the message ID.
 
-즉 `0b11110000(0xF0)`과 `0b11011110000(0x6F0)`은 로그에서 동일한 메시지 ID로 취급받아 key 값에 `0xF0`이 저장됩니다.
+In other words, both `0b11110000(0xF0)` and `0b11011110000(0x6F0)` will be treated as the same message ID in the log, with the key value being `0xF0`.
 
-### 종단 저항
-CAN 버스에는 버스 양 끝단에 120Ω 종단 저항이 하나씩, 총 2개 존재해야 합니다.
+### Termination Resistor
+There should be one 120Ω termination resistor at each end of the CAN bus, for a total of 2 resistors.
 
-TMA-1의 CAN 트랜시버에는 기본적으로 120Ω 저항이 장착되어 있습니다. 차량 설계 시 이를 고려하여 CAN 버스를 구성해야 합니다.
+The TMA-1's CAN transceiver comes with a built-in 120Ω resistor. When designing your vehicle, make sure to consider this for the CAN bus configuration.
 
-다른 장비에 이미 종단 저항이 2개 있다면, 트랜시버의 120Ω 종단저항은 제거합니다.
-
-<br>
-
-## 1-6. 디지털 신호
-8개의 DIN 채널의 디지털 HIGH/LOW를 기록하는 기능입니다. PCB의 DIGITAL 영역에 부품을 장착해야 사용할 수 있습니다.
-
-0V면 LOW, 1V 이상이 입력되면 HIGH로 인식합니다. 50V까지 입력할 수 있습니다.
-
-* 100ms마다 기록됩니다.
-* TMA-1 설정 도구의 *Datalogging - Sensors - Digital* 옵션을 켜야 활성화됩니다.
+If there are already two termination resistors in other devices, you should remove the transceiver's 120Ω termination resistor.
 
 <br>
 
+## 1-6. Digital Signals
+TMA-1 records the digital HIGH/LOW of 8 DIN channels. Components in the PCB's DIGITAL area are required for this feature.
 
-## 1-7. 아날로그 신호
-4개의 AIN 채널을 통해 아날로그 전압을 기록하는 기능입니다. PCB의 ANALOG 영역에 부품을 장착해야 사용할 수 있습니다.
+It recognizes LOW for 0V and HIGH for 1V or higher input. It can handle inputs up to 50V.
 
-ANALOG 영역의 전압 분배 회로를 거쳐 STM32의 3.3V ADC에 입력되므로, 전압 분배 저항을 적절히 설정하면 다양한 아날로그 전압을 입력받을 수 있습니다.
-
-전압 분배 저항값 설정은 [TMA-1 DIY 가이드](https://github.com/luftaquila/monolith/wiki/TMA%E2%80%901-DIY-%EA%B0%80%EC%9D%B4%EB%93%9C)를 참고합니다.
-
-* 100ms마다 기록됩니다.
-* TMA-1 설정 도구의 *Datalogging - Sensors - Analog* 옵션을 켜야 활성화됩니다.
+- Data is recorded every 100ms.
+- To activate this feature, you need to enable the *Datalogging - Sensors - Digital* option in the TMA-1 Configuration Tool.
 
 <br>
 
-## 1-8. 휠 스피드(디지털 파형 주기)
-4개의 PIN 채널을 통해 rising edge를 검출하여 디지털 신호의 주기를 측정하는 기능입니다. PCB의 PULSE 영역에 부품을 장착해야 사용할 수 있습니다.
+## 1-7. Analog Signals
+TMA-1 records analog voltages using 4 AIN channels. Components in the PCB's ANALOG area are required for this function.
 
-4개의 입력 채널에서 모두 rising edge가 2회 검출되었을 때, 각 채널에서의 rising edge 간 시간차로 기록됩니다.
+The voltage is recorded by the STM32's 3.3V ADC through the voltage distribution circuit in the ANALOG area, allowing various analog voltages by properly setting the voltage distribution resistor values. For guidance on setting voltage distribution resistor values, refer to the [TMA‐1 DIY Guide](https://github.com/luftaquila/monolith/wiki/%5BEN%5D-TMA%E2%80%901-DIY-Guide).
 
-대부분의 휠 스피드 센서는 자석을 이용해 다음과 같은 사각 파형을 출력합니다.
-
-<img src='https://github.com/luftaquila/monolith/assets/17094868/45ac56dc-e8fc-429e-ab6e-c0ee886a90a7' width='500px'>
-
-PULSE 영역의 전압 분배 저항을 적절히 설정하여 디지털 파형의 HIGH/LOW를 구분하는 기준 전압을 설정할 수 있습니다.
-
-휠 스피드 센서 스펙에 맞게 [TMA-1 DIY 가이드](https://github.com/luftaquila/monolith/wiki/TMA%E2%80%901-DIY-%EA%B0%80%EC%9D%B4%EB%93%9C)를 참고하여 전압 분배 저항을 설정합니다.
-
-* 측정은 100ms마다 활성화됩니다. 
-* rising edge 간의 시간차가 1초를 넘어가는 경우 timer가 reload되며 정확한 시간을 측정할 수 없습니다.
-* TMA-1 설정 도구의 *Datalogging - Sensors - Pulse* 옵션을 켜야 활성화됩니다.
+- Data is recorded every 100ms.
+- To activate this feature, you need to enable the *Datalogging - Sensors - Analog* option in the TMA-1 Configuration Tool.
 
 <br>
 
-## 1-9. 3축 가속도
-3축 가속도를 100ms마다 측정하고 기록합니다. PCB의 ACCELEROMETER 영역에 부품을 장착해야 사용할 수 있습니다.
+## 1-8. Wheel Speed Meter (Digital Pulse Period)
+TMA-1 measures the period of digital signals by detecting rising edges on 4 PIN channels. Components in the PCB's PULSE area are required for this feature.
 
-* 측정 범위는 ±4g입니다.
-* TMA-1 설정 도구의 *Datalogging - Sensors - Accelerometer* 옵션을 켜야 활성화됩니다.
+When two rising edges are detected on all 4 input channels, the time difference between rising edges in each channel is recorded.
 
-<br>
+Most wheel speed sensors output a square waveform using magnets, as shown below:
 
-## 1-10. GPS 위치 정보
-GPS 위치 정보를 100ms마다 수신하고 기록합니다. PCB의 GPS 영역에 부품을 장착하고, 외장 안테나를 부착해야 합니다.
+![Wheel Speed Sensor Waveform](https://github.com/luftaquila/monolith/assets/17094868/45ac56dc-e8fc-429e-ab6e-c0ee886a90a7)
 
-GPS 모듈로부터 수신한 NMEA GPRMC 메시지를 해석하여 위치 정보를 기록합니다.
+By properly setting the voltage distribution resistor in the PULSE area, you can define the voltage threshold that separates HIGH and LOW for the digital waveform.
 
-* TMA-1 설정 도구의 *Datalogging - Sensors - GPS* 옵션을 켜야 활성화됩니다.
-* 모듈과 함께 제공되는 기본 안테나를 사용해도 무방하지만, 수신 감도가 떨어질 수 있습니다.
+Refer to the [TMA‐1 DIY Guide](https://github.com/luftaquila/monolith/wiki/%5BEN%5D-TMA%E2%80%901-DIY-Guide) to set the voltage distribution resistor based on your wheel speed sensor's specifications.
 
-<br>
-
-## 1-11. 전원 전압 / CPU 온도
-1s마다 전원 전압과 STM32F4 코어 온도를 기록합니다. 기본 기능으로 비활성화할 수 없습니다.
-
-TMA-1의 최대 공급 전압은 28V이나, 26.4V를 초과하는 전원 전압은 26.4V로 기록됩니다.
+- Measurement is activated every 100ms.
+- If the time difference between rising edges exceeds 1 second, the timer is reloaded and precise timing cannot be measured.
+- To activate this feature, you need to enable the *Datalogging - Sensors - Pulse* option in the TMA-1 Configuration Tool.
 
 <br>
 
-# 2. 커넥터
-## 2-1. Main I/O 커넥터(J1)
+## 1-9. 3-Axis Acceleration
+TMA-1 records 3-axis acceleration every 100ms. Components in the PCB's ACCELEROMETER area are required for this feature.
+
+- The measurement range is ±4g.
+- To activate this feature, you need to enable the *Datalogging - Sensors - Accelerometer* option in the TMA-1 Configuration Tool.
+
+<br>
+
+## 1-10. GPS Location Information
+TMA-1 records GPS location every 100ms. Components in the PCB's GPS area are required for this feature, and an external antenna must be attached.
+
+It interprets location information from NMEA GPRMC messages received from the GPS module.
+
+- To activate this feature, you need to enable the *Datalogging - Sensors - GPS* option in the TMA-1 Configuration Tool.
+- While you can use the basic antenna provided with the module, it may result in reduced sensitivity.
+
+<br>
+
+## 1-11. Power Voltage / CPU Temperature
+TMA-1 records power voltage and STM32F4 core temperature every second. These are basic functions that cannot be deactivated.
+
+The maximum supply voltage of TMA-1 is 28V, but the voltage exceeding 26.4V will be recorded as 26.4V.
+
+<br>
+
+# 2. Connectors
+## 2-1. Main I/O Connector (J1)
 
 * Model: Molex Mini-Fit Jr. 5569-24A
 * Mate: Molex Mini-Fit Jr. 5557-24R
@@ -194,7 +191,7 @@ TMA-1의 최대 공급 전압은 28V이나, 26.4V를 초과하는 전원 전압�
 |GND|DIN1|DIN3|DIN5|DIN7|AIN1|AIN3|PIN1|PIN3|LOG_RX|SCL|CAN_L|
 
 
-## 2-2. UART DEBUG 커넥터(J2)
+## 2-2. UART DEBUG Connector (J2)
 * Model: 2.54mm Pin Header
 
 <img src='https://github.com/luftaquila/monolith/assets/17094868/4330e2b7-a4c7-4dcc-913e-9efba5c6c1c0' width='400px'>
