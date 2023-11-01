@@ -27,9 +27,7 @@ TMA-1이 생성한 `YYYY-MM-DD-HH-mm-ss.log` 형식의 로그 파일을 선택�
 # 그래프 뷰어
 `그래프 추가` 버튼을 누르면 빈 그래프가 생성됩니다. `데이터 추가` 버튼을 눌러 그래프 범례를 추가할 수 있습니다.
 
-데이터 추가 UI는 TMA-2의 데이터 소스 설정 UI와 동일합니다.
-
-[데이터 소스](https://github.com/luftaquila/monolith/wiki/TMA%E2%80%902-%ED%81%B4%EB%9D%BC%EC%9D%B4%EC%96%B8%ED%8A%B8-%EC%82%AC%EC%9A%A9-%EA%B0%80%EC%9D%B4%EB%93%9C#%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%86%8C%EC%8A%A4)를 참고해 그래프에 데이터를 추가합니다.
+데이터 추가 UI는 TMA-2의 데이터 소스 설정 UI와 동일합니다. [데이터 소스](https://github.com/luftaquila/monolith/wiki/TMA%E2%80%902-%ED%81%B4%EB%9D%BC%EC%9D%B4%EC%96%B8%ED%8A%B8-%EC%82%AC%EC%9A%A9-%EA%B0%80%EC%9D%B4%EB%93%9C#%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%86%8C%EC%8A%A4)를 참고해 그래프에 데이터를 추가합니다.
 
 * 그래프를 여러 개 추가하면 성능이 저하될 수 있습니다. 대신 페이지를 새 탭에서 하나 더 열어 동일한 파일을 업로드하고 그래프를 그리는 것을 권장합니다. ([#6](https://github.com/luftaquila/monolith/issues/6))
 
