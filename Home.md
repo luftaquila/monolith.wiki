@@ -12,7 +12,7 @@
 
 <hr>
 
-This is a usage guide to the Monolith TMA-1, TMA-2 and TMA-3.
+This is a usage guide to the Monolith components.
 
 If you have any problems or questions while using monolith, you can post it as a Q&A in the [Discussions](https://github.com/luftaquila/monolith/discussions) tab.
 
