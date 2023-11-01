@@ -12,7 +12,7 @@
 
 <hr>
 
-This is a usage guide to the Monolith components.
+This is a usage guide to the Monolith.
 
 If you have any problems or questions while using monolith, you can post it as a Q&A in the [Discussions](https://github.com/luftaquila/monolith/discussions) tab.
 
