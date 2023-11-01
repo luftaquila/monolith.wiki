@@ -87,7 +87,7 @@ The ESP32 will connect to the driver's smartphone hotspot network to access to t
 * COM Port<br>This is the serial port used during firmware upload. The config tool will auto-detect the CP2102 UART chipset if you leave it blank. You can find the correct serial port in the device manager and put the port number manually if the auto-detect fails.
 
 ## Firmware Upload
-Connect the ESP32's Type-C USB port to the computer and simply press the "Flash ESP32" button. The upload will be done automatically
+Connect the ESP32's Type-C USB port to the computer and simply press the `Flash ESP32` button. The upload will be done automatically
 
 However, the ESP32 needs to be in `DOWNLOAD_BOOT` mode during the firmware upload. There are two methods to put ESP32 in download mode.
 
@@ -99,7 +99,7 @@ If the ESP32 is attached to the TMA-1 board and a 10uF capacitor (C1) is install
 To upload firmware to the ESP32 not on the TMA-1 board, you need to use the second method.
 
 ### 2. EN
-The ESP32 development board has an EN (Enable) button. After pressing the "Flash ESP32" button and waiting for a moment, you will see the following message on the console:
+The ESP32 development board has an EN (Enable) button. After pressing the `Flash ESP32` button and waiting for a moment, you will see the following message on the console:
 
 ```
 INFO: flashing TMA-1 ESP32 binary...
@@ -107,7 +107,7 @@ esptool.py v4.5.1
 Serial port COM #
 ```
 
-At this point, press the EN button on the ESP32, and the firmware upload will proceed. Keep pressing the button until you see the message "Writing at 0x########... (## %)" displayed, and then release it.
+At this point, press the EN button on the ESP32, and the firmware upload will proceed. Keep pressing the button until you see the message `Writing at 0x########... (## %)` displayed, and then release it.
 
 # 5. Uninstall
 1. Delete the *C:/monolith* directory.
