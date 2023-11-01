@@ -94,7 +94,7 @@ All data sources except the CAN traffic are categorized as standard data sources
 
 Select `standard` in the configuration and select the source in the dropdown menu.
 
-#### CAN 데이터 소스
+#### CAN Data Sources
 CAN messages consist of 8 bytes and usually contain multiple information like the following example:
 
 <img src='https://github.com/luftaquila/monolith/assets/17094868/4752460d-9c72-4505-8cbf-20cc41c9ce88' width='600px'>
@@ -115,22 +115,22 @@ You can specify a part of the CAN message to be shown as the data.
 <br>
 
 ## 2-3. UI export/import
-UI 설정 또한 브라우저에 저장됩니다. 다른 브라우저를 사용하여 접속하면 UI를 새로 설정해야 합니다.
+UI configuration is also stored in the browser. If you access the client using a different browser, you will need to set it again.
 
-매번 UI를 일일히 다시 설정하지 않도록 UI 내보내기와 불러오기 기능을 지원합니다.
+The client supports UI export and import features to avoid setting the UI every time manually.
 
-`UI 설정 내보내기` 버튼을 누르면 현재 설정된 UI가 `ui_config.json` 파일로 다운로드됩니다.
+The current UI configurations will be downloaded as `ui_config.json` file if you press the `export UI` button.
 
-`UI 설정 불러오기` 버튼을 누르면 파일 업로드 팝업이 표시됩니다.
+The file upload popup will be shown if you press the `import UI` button.
 
 ![image](https://github.com/luftaquila/monolith/assets/17094868/e503a9c9-1bd1-4d8f-a429-70d9c1d9be24)
 
-내보냈던 `ui_config.json` 파일을 선택하고 확인 버튼을 누르면, 해당 UI가 그대로 적용됩니다.
+Select `ui_config.json` file downloaded and press confirm to apply the previous UI configuration.
 
-아래 샘플 UI 설정을 복사해 `ui_config.json` 파일로 저장하고 불러오면 미리 설정된 샘플 UI가 적용됩니다.
+You can apply the sample UI by copying the configuration below and saving it as `ui_config.json` and importing it.
 
 <details>
-<summary>샘플 ui_config.json</summary>
+<summary>sample ui_config.json</summary>
 
 ```json
 [
