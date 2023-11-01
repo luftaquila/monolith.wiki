@@ -13,10 +13,10 @@ TMA-1 Configuration Tool requires at least 5.5GB storage space and will download
 1. Download the latest Monolith installer (`monolith-installer-<version>.exe`) from the [release](https://github.com/luftaquila/monolith/releases/latest).
 1. When you download or run the installation file, you'll see security warnings like the following:
     * Chrome SafeBrowsing<br><img src='https://github.com/luftaquila/monolith/assets/17094868/359a87ca-0c6e-4e96-90e1-4a1f05fcadc2' width='400px'><br>Click the `▸` button on the right, then select `Download suspicious file`.<br><br>
-    * Windows Defender SmartScreen<br><img src='https://github.com/luftaquila/monolith/assets/17094868/0e9d7835-b0e2-420c-9761-ebbce3888600' width='400px'><br>Click "More info" then select "Run anyway"<br><br>
+    * Windows Defender SmartScreen<br><img src='https://github.com/luftaquila/monolith/assets/17094868/0e9d7835-b0e2-420c-9761-ebbce3888600' width='400px'><br>Click `More info` then select `Run anyway`<br><br>
     * Other antiviruses<br>Allow the downloaded installation file in your antivirus software.<br><br>
 3. Run the installer and Monolith will be installed in the *C:/monolith* directory.
-4. When you see the message "*Installation complete!*" displayed, you can close the installer.
+4. When the message *Installation complete!* is printed, you can close the installer.
 
 # 2. Run
 1. 파일 탐색기를 열어 *C:/monolith/builder* 경로로 이동합니다.
