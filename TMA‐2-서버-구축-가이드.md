@@ -1,9 +1,9 @@
-대부분의 경우 기본으로 제공되는 TMA-2 텔레메트리 서버(monolith.luftaquila.io)를 사용하면 됩니다.
+대부분 기본으로 제공되는 TMA-2 텔레메트리 서버(monolith.luftaquila.io)를 사용하면 됩니다.
 
 > 기본 모노리스 서버를 사용하려면 먼저 사용자 등록을 해야 합니다.<br>
 > [mail@luftaquila.io](mailto:mail@luftaquila.io) 로 학교, 팀 이름, 사용할 차량 ID와 key를 보내 주세요.
 
-별도로 서버를 구축하여 운영하고 싶다면 본 가이드를 따라 직접 서버를 self-hosting할 수 있습니다.
+별도로 서버를 구축하여 운영하고 싶은 경우에만 본 가이드를 따라 직접 서버를 self-hosting합니다.
 
 기본적인 도메인 설정, Linux 명령어 등을 알고 있다고 가정하고 작성된 가이드입니다.
 
