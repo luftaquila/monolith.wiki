@@ -19,89 +19,87 @@ TMA-1 Configuration Tool requires at least 5.5GB storage space and will download
 4. When the message *Installation complete!* is printed, you can close the installer.
 
 # 2. Run
-1. 파일 탐색기를 열어 *C:/monolith/builder* 경로로 이동합니다.
-1. `main.exe` 파일을 실행해 TMA-1 설정 도구를 실행합니다.
+1. Open the File Explorer and navigate to the *C:/monolith/builder* directory.
+2. Run the `main.exe` file to launch the TMA-1 configuration tool.
 
 <img src='https://github.com/luftaquila/monolith/assets/17094868/2350a23e-c4a7-4766-830a-d4313ee9fbee' width='700px'>
 
 <br>
 
 # 3. STM32
-TMA-1의 주요 기능은 모두 STM32F4 개발보드가 담당합니다. 보드에 펌웨어를 업로드해야 정상적으로 작동합니다.
+The TMA-1's primary functions are handled by the STM32F4 development board. You need to upload firmware to the board first for it to work correctly.
 
 ## Options
-[TMA‐1 기능 및 사용 가이드](https://github.com/luftaquila/monolith/wiki/TMA%E2%80%901-%EA%B8%B0%EB%8A%A5-%EB%B0%8F-%EC%82%AC%EC%9A%A9-%EA%B0%80%EC%9D%B4%EB%93%9C)를 참고하여 사용할 기능을 활성화합니다.
+Refer to [TMA‐1 Features and Usage Guide](https://github.com/luftaquila/monolith/wiki/%5BEN%5D-TMA%E2%80%901-Features-and-Usage-Guide) to enable the desired features.
 
 * Datalogging
   * Output
-    * SD Card<br>Micro SD 카드에 로그를 저장합니다. 기본 기능으로 비활성화할 수 없습니다.
-    * Telemetry<br>무선 실시간 모니터링 기능을 활성화합니다.
-    * Serial<br>LTX 핀에서 115200bps 3.3V UART로 로그를 출력합니다. 사용하지 않는다면 비활성화해야 성능이 향상됩니다.
-  * Sensors<br>각 측정 기능의 활성화 여부를 선택합니다. 입력 전압과 CPU 온도 모니터링은 기본 기능으로 비활성화할 수 없습니다.
+    * SD Card<br>All logs will be stored on the Micro SD card. This is a default feature and cannot be disabled.
+    * Telemetry<br>Enables wireless real-time monitoring functionality.
+    * Serial<br>Transmit logs to the `LTX` pin using a 115200bps 3.3V UART. If not in use, it should be disabled for better performance.
+  * Sensors<br>Turn on each desired feature and turn off if not used. Input voltage and CPU temperature monitoring is a default feature and cannot be disabled.
 
 * Upload
-  * Debug Mode<br>TMA-1의 디버그 메시지를 DEBUG UART 포트로 출력합니다.<br>활성화 시 데이터로깅 성능을 심각하게 저해하므로 작동 확인 시에만 사용해야 합니다.<br>Debug Mode를 비활성화해도 DEBUG UART 포트를 통한 RTC 동기화 기능은 정상적으로 작동합니다.
+  * Debug Mode<br>Outputs debug messages from TMA-1 to the DEBUG UART port. This feature should turned off during the actual use, as this feature significantly drops performance. RTC synchronization via the DEBUG UART port will not affected by this option.
 
-  * Release Build<br>빌드 시 릴리즈 옵션(`-O2`)으로 컴파일합니다. 비활성화하면 `-g -gdwarf-2` 옵션으로 빌드합니다.<br>STLink 런타임 디버깅을 사용할 것이 아니라면 항상 활성화된 상태로 둡니다.
+  * Release Build<br>Compiles the firmware with release option (`-O2`). If disabled, the firmware will built with `-g -gdwarf-2` options. Always keep this enabled unless you intend to use STLink runtime debugging.
 
+## Firmware Upload
+STLink is used for uploading the firmware. You can use other similar products as well.
 
-## 펌웨어 업로드
-STLink는 [이 제품](https://smartstore.naver.com/misoparts/products/5263743411)을 사용합니다. 다른 것도 무방합니다.
+Before connecting STLink to your computer, make sure to install the [STLink Driver](https://www.st.com/en/development-tools/stsw-link009.html).
 
-먼저 STLink를 컴퓨터에 연결하기 전에 [STLink Driver](https://www.st.com/en/development-tools/stsw-link009.html)를 설치합니다.
-
-STM32F4 개발보드와 STLink의 `SWDIO`, `SWCLK`, `GND`를 서로 연결하고, STLink를 컴퓨터와 연결합니다.
+Connect the STM32F4 development board and STLink by connecting `SWDIO`, `SWCLK`, and `GND`. Then connect STLink to your computer.
 
 ![image](https://github.com/luftaquila/monolith/assets/17094868/a483f51e-0b09-4d7f-8b6a-e2e56ce44483)
 
 ![image](https://github.com/luftaquila/monolith/assets/17094868/cf3326a7-1c13-4814-8dfb-94a49735bc97)
 
+Power up the TMA-1 and press the `FLASH TMA-1` button. The firmware will be automatically built and uploaded to the device.
 
-장비에 전원을 공급하고 `FLASH TMA-1` 버튼을 누르면 자동으로 펌웨어를 빌드하고 장비에 업로드합니다.
+If the operation fails, copy the messages from the console and post them as a Q&A in [Discussions](https://github.com/luftaquila/monolith/discussions).
 
-작업이 실패했다면 콘솔에 출력되는 메시지를 복사하여 [Discussions](https://github.com/luftaquila/monolith/discussions)에 Q&A로 올리면 됩니다.
+## RTC Synchronization
+Manually synchronize the RTC clock of the TMA-1 with your computer.
 
-## RTC 동기화
-TMA-1의 RTC 시계를 수동으로 컴퓨터와 동기화합니다.
+1. Connect the TMA-1's DEBUG UART pin header to your computer via UART to USB converter.
+2. Connect the `TX` pin of the TMA-1 to the `RX` of the converter and vice versa.
+3. Press the `Sync RTC` button and select the COM port of the UART to USB converter for synchronization.
 
-1. TMA-1의 DEBUG UART 핀 헤더를 UART to USB 컨버터를 통해 연결합니다.
-1. TMA-1의 `TX` 핀은 컨버터의 `RX`에, TMA-1의 `RX`는 컨버터의 `TX`에 연결합니다.
-1. `Sync RTC` 버튼을 누르고, UART to USB 컨버터의 COM 포트를 선택하면 동기화가 진행됩니다.
-
-* 동기화에 여러 번 실패한다면 TMA-1 전원을 껐다 켠 후 재시도합니다.
-* 텔레메트리 기능을 사용한다면 서버와 연결할 때 자동으로 시간을 동기화하므로 수동 RTC 동기화를 진행할 필요가 없습니다.
+* If synchronization fails multiple times, recycle the power of TMA-1 before trying again.
+* If you are using the telemetry feature, you don't need to do the manual sync since it will automatically synchronize the time when connected to the TMA-2 server.
 
 <br>
 
 # 4. ESP32
-텔레메트리 기능을 사용하려면 ESP32에도 펌웨어를 업로드해야 합니다.
+You need to upload firmware to the ESP32 for the telemetry feature to work.
 
 ## Options
-ESP32가 연결할 Wi-Fi Hotspot과 텔레메트리 채널 등을 설정합니다.
+Configure the settings for the ESP32, such as the Wi-Fi Hotspot network and the telemetry channel.
 
-ESP32는 차량에 탑승하는 드라이버의 스마트폰 핫스팟 네트워크와 연결하여 인터넷에 접속합니다.
+The ESP32 will connect to the driver's smartphone hotspot network to access to the Internet(TMA-2 server).
 
-* Wi-Fi Hotspot SSID<br>ESP32가 연결할 Wi-Fi 핫스팟 네트워크의 이름입니다.
-* Wi-Fi Hotspot Password<br>핫스팟 네트워크의 비밀번호입니다.
-* Channel Name<br>서버 사용자 등록 시 설정한 채널 이름입니다.
-* Channel key<br>서버 사용자 등록 시 설정한 passkey입니다.
-* Server Name<br>사용할 TMA-2 텔레메트리 서버 주소입니다.<br>별도로 구축하지 않았다면 기본값인 `monolith.luftaquila.io`로 둡니다.
-* COM Port<br>펌웨어 업로드 시 사용할 시리얼 포트입니다.<br>공란으로 두면 자동으로 CP2102 UART 칩셋을 찾아 업로드를 시도합니다.<br>업로드가 잘 되지 않는다면 장치 관리자에서 정확한 시리얼 포트를 찾아 포트 이름을 입력합니다.
+* Wi-Fi Hotspot SSID<br>This is the name of the Wi-Fi hotspot network that the ESP32 will connect to.
+* Wi-Fi Hotspot Password<br>This is the password for the hotspot network.
+* Channel Name<br>This is the channel name you set while user registration.
+* Channel key<br>This is the passkey you set while user registration.
+* Server Name<br>This is the address of the TMA-2 telemetry server to be used. If you didn't configure your own TMA-2 server, leave it to the default value `monolith.luftaquila.io`.
+* COM Port<br>This is the serial port used during firmware upload. The config tool will auto-detect the CP2102 UART chipset if you leave it blank. You can find the correct serial port in the device manager and put the port number manually if the auto-detect fails.
 
-## 펌웨어 업로드
-ESP32의 C타입 USB 단자와 컴퓨터를 연결하고 `Flash ESP32` 버튼을 누르기만 하면 모든 과정을 자동으로 진행합니다.
+## Firmware Upload
+Connect the ESP32's Type-C USB port to the computer and simply press the "Flash ESP32" button. The upload will be done automatically
 
-단, ESP32는 프로그램 업로드 시 `DOWNLOAD_BOOT` 모드로 진입해야 합니다. 여기에는 두 가지 방법이 있습니다.
+However, the ESP32 needs to be in `DOWNLOAD_BOOT` mode during the firmware upload. There are two methods to put ESP32 in download mode.
 
 ![KakaoTalk_20231020_154304966](https://github.com/luftaquila/monolith/assets/17094868/24f2b458-d78a-4b75-8f11-99fbb5eae06b)
 
-### 1. 10uF capacitor
-ESP32를 TMA-1 보드에 장착하고, 보드에 `C1` 10uF 커패시터를 장착했다면 자동으로 ESP32가 업로드 모드로 진입합니다.
+### 1. 10uF Capacitor
+If the ESP32 is attached to the TMA-1 board and a 10uF capacitor (C1) is installed on the board, the ESP32 will automatically enter the download mode.
 
-ESP32를 TMA-1 보드에서 분리한 상태로 펌웨어를 업로드하려면 2번 방법을 사용해야 합니다.
+To upload firmware to the ESP32 not on the TMA-1 board, you need to use the second method.
 
 ### 2. EN
-ESP32 개발보드에는 EN 버튼이 있습니다. `Flash ESP32` 버튼을 누르고 조금 기다리면 콘솔에 다음과 같은 메시지가 표시됩니다.
+The ESP32 development board has an EN (Enable) button. After pressing the "Flash ESP32" button and waiting for a moment, you will see the following message on the console:
 
 ```
 INFO: flashing TMA-1 ESP32 binary...
@@ -109,11 +107,7 @@ esptool.py v4.5.1
 Serial port COM #
 ```
 
-이 때, ESP32의 EN 버튼을 누르면 펌웨어 업로드가 진행됩니다.
-
-`Writing at 0x########... (## %)` 메시지가 표시될 때까지 버튼을 계속 누르고 있다가, 메시지가 표시되면 뗍니다.
-
-<br>
+At this point, press the EN button on the ESP32, and the firmware upload will proceed. Keep pressing the button until you see the message "Writing at 0x########... (## %)" displayed, and then release it.
 
 # 5. Uninstall
-1. *C:/monolith* 디렉터리를 삭제합니다.
+1. Delete the *C:/monolith* directory.
