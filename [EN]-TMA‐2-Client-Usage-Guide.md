@@ -1,6 +1,8 @@
 This is a web client to monitor the real-time data TMA-1 transmitted.
 
-The service is provided on https://monolith.luftaquila.io/live/.
+The service is provided at https://monolith.luftaquila.io/live/.
+
+TMA-2 web client is not translated into English yet. But there are only a few Koreans that can easily translated by Chrome's Website Translator.
 
 ![image](https://github.com/luftaquila/monolith/assets/17094868/2a3ce45e-7c4f-48d6-90b2-977c45cd4244)
 
