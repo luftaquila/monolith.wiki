@@ -172,7 +172,7 @@ This is a list of components to activate the NEO-6/7M GPS monitoring.
 
 <br>
 
-# 3. 펌웨어 업로드
-하드웨어를 모두 제작했다면 장비에 펌웨어를 업로드해야 합니다. 
+# 3. Firmware Upload
+If you finished building the hardware, the next step is uploading firmware to your TMA-1.
 
-펌웨어를 빌드하고 업로드하는 방법은 [TMA-1 설정 도구 가이드](https://github.com/luftaquila/monolith/wiki/TMA%E2%80%901-%EC%84%A4%EC%A0%95-%EB%8F%84%EA%B5%AC-%EA%B0%80%EC%9D%B4%EB%93%9C)를 참고하여 진행합니다.
+You can refer to the [TMA‐1 Configuration Tool Guide](https://github.com/luftaquila/monolith/wiki/%5BEN%5D-TMA%E2%80%901-Configuration-Tool-Guide) to build and upload the firmware to the TMA-1.
