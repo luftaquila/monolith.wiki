@@ -7,15 +7,14 @@ The PCB of the TMA-1 is designed with the KiCAD 7.0 and is a key component to bu
 
 If you want to use the modified PCB of your own, you can download the circuit diagram and PCB artwork at [device/hardware](https://github.com/luftaquila/monolith/tree/main/device/hardware).
 
-### Build
 Download the [PCB gerber file](https://github.com/luftaquila/monolith/blob/main/device/hardware/gerber/gerber.zip) and order the sample PCB.
 
 * [PCBWay](https://www.pcbway.com/QuickOrderOnline.aspx) (MOQ 5, $39.72)
 * [JLCPCB](https://jlcpcb.com/) (MOQ 5, $11.00)
 
-These sites support online order placement by uploading the gerber file. Just choose your PCB color
+These sites support online order placement by uploading the gerber file. Just choose your PCB color and order it.
 
-> The prototype of the Monolith TMA-1 is sponsored by PCBWay.
+> The prototype of the Monolith TMA-1 was sponsored by PCBWay.
 
 <br>
 
@@ -39,55 +38,46 @@ These resistors that need your calculations are only on the **ANALOG** section(R
 <br>
 
 # 2. BOM (Bill of Materials)
-This is a list of required components to be installed.
+This is a list of components that need to be installed on the PCB.
 
-* 표시된 수량은 제작에 필요한 최소 수량입니다.
-* 가격은 글 작성 시점의 대략적인 가격입니다.
+* Marked quantity is the minimal quantity for the build.
+* Marked price is the approximate value at the point of this guide was written.
 
-## 2-0. BOM 리스트
-필요한 모든 부품들을 담아놓은 BOM 리스트입니다.
+I'm from South Korea and have no idea which sites other countries are using to purchase electronic components. I found out that some modules popular in our country are not popular in other countries.
 
-최대한 많은 부품을 엘레파츠에서 담고, 일부 없는 부품은 디바이스마트에서, 가격차가 2배 이상인 부품은 가장 저렴한 곳에서 담았습니다.
+Hence, I attached the exact product links from eBay and Aliexpress. Popular components such as resistors, capacitors and comparators(LM393) are not linked.
 
-|항목|판매처|가격|배송비|계|링크|
-|:--:|:---:|:--:|:---|:---:|:---:| 
-|PCB|JLCPCB|$11.00<br>₩10,000|$6.98 (E-express)<br>₩4,000|$18 (약 ₩24,000)<br>₩14,000|[JLCPCB](https://jlcpcb.com/)<br>[하라는코딩은안하고](https://smartstore.naver.com/luftaquila/products/9276108157)|
-|STM32F407 개발보드|Aliexpress|₩16,500|₩0|₩16,500|[Aliexpress](https://ko.aliexpress.com/item/4000311704641.html?gatewayAdapt=glo2kor)|
-|여러 부품|엘레파츠|₩25,000|₩2,700|₩27,700|[엘레파츠 BOM 리스트](https://www.eleparts.co.kr/bom/share?pj_seq=E3L8J7VG6&hseq=XYUE4BI3)|
-|여러 부품|디바이스마트|₩14,740|₩2,700|₩17,440|[가속도 센서 1개](https://www.devicemart.co.kr/goods/view?no=1279459)<br>[GPS 안테나 1개](https://www.devicemart.co.kr/goods/view?no=14870400)<br>[메인 커넥터 1개](https://www.devicemart.co.kr/goods/view?no=26951)<br>[커넥터 플러그 1개](https://www.devicemart.co.kr/goods/view?no=22713)<br>[커넥터 터미널 30개](https://www.devicemart.co.kr/goods/view?no=3938)|
-|여러 부품|알파마이크로|₩9,280|₩3,000|₩12,280|[DC-DC 컨버터](https://smartstore.naver.com/misoparts/products/5356716694)<br>[CAN 트랜시버](https://smartstore.naver.com/misoparts/products/5262031124)<br>[GPS 모듈](https://smartstore.naver.com/misoparts/products/5533550162)<br>[STLink v2](https://smartstore.naver.com/misoparts/products/5263743411)<br>[UART to USB 컨버터](https://smartstore.naver.com/misoparts/products/5832238977)|
-
-총 구매 비용 약 ₩80,000 ~ ₩90,000
+It costs approximately $75 to build one TMA-1 in South Korea. I have no idea about other countries.
 
 <br>
 
-## 2-1. 필수 부품
+## 2-1. Essential Components
 
-TMA-1을 구성하는 필수 부품 목록입니다.
+This is a list of essential components to run the TMA-1.
 
-|부품명|번호|수량|가격 및 구매처|비고|
+|Component|PCB marking|Quantity|Product link|Notes|
 |:---:|:-:|:-:|:----|:-----:|
-|PCB|-|1개|[JLCPCB](https://jlcpcb.com/) ($18 / 약 ₩24,000)<br>[하라는코딩은안하고](https://smartstore.naver.com/luftaquila/products/9276108157) (₩14,000)|JLCPCB는 5장, 스마트스토어는 1장 가격입니다.<br>스마트스토어는 개발자가 직접 판매하는 상품입니다.|
-|STM32F407VET6 개발보드|U1|1개|[디바이스마트](https://www.devicemart.co.kr/goods/view?no=1326905) (₩40,700)<br>[Aliexpress 1](https://ko.aliexpress.com/item/1005002761029797.html?gatewayAdapt=glo2kor) (₩18,000)<br>[Aliexpress 2](https://ko.aliexpress.com/item/4000311704641.html?gatewayAdapt=glo2kor) (₩16,500)|Aliexpress 2번은 신규 가입 할인 시 ₩11,300<br>국내와 해외 가격차가 2배가 넘으니 해외에서 미리 사 둡시다.|
-|2열 80핀 핀헤더 소켓|U1|2개|[엘레파츠](https://www.eleparts.co.kr/goods/view?no=8948) (₩950)|STM32 개발보드를 PCB에 장착하는데 필요합니다.<br>실제로는 2*24핀만 필요하니 잘라서 사용하세요|
-|MP1584EN 3.3V DC-DC 컨버터|U3|1개|[엘레파츠](https://www.eleparts.co.kr/goods/view?no=4105031) (₩4,200)<br>[디바이스마트](https://www.devicemart.co.kr/goods/view?no=1321132) (₩2,200)<br>[알파마이크로](https://smartstore.naver.com/misoparts/products/5356716694) (₩580)<br>[Aliexpress](https://ko.aliexpress.com/item/1005003880292594.html?gatewayAdapt=glo2kor) (₩700)|디바이스마트와 알파마이크로 제품은 3.3V 고정이 아닌 가변 타입입니다.<br>가변저항 돌리면서 멀티미터로 3.3V 맞춰 놓고 사용하면 됩니다.|
-|MOLEX 5569-24A Main I/O 커넥터|J1|1개|[디바이스마트](https://www.devicemart.co.kr/goods/view?no=26951) (₩1,500)|[5566-24A](https://www.devicemart.co.kr/goods/view?no=358)를 사용해도 됩니다.|
-|MOLEX 5557-24R Main I/O 커넥터 플러그||1개|[디바이스마트](https://www.devicemart.co.kr/goods/view?no=22713) (₩550)||
-|MOLEX 5557-24R Main I/O 커넥터 터미널||30개|[디바이스마트](https://www.devicemart.co.kr/goods/view?no=3938) (₩1,650)||
-|5mm LED|D1-D6|6개|-|색깔은 취향에 맞게 골라 저항값만 맞춰 사용하면 됩니다.<br>개인적으로 [확산형 5mm 고휘도 LED](https://www.eleparts.co.kr/goods/brand?brand_code=3195)를 좋아합니다.|
-|1/4W LED 전류제한 저항<br>100Ω|R1-R6|6개|-|D1-D6 LED 공급 전압은 3.3V입니다.<br>LED 색깔별 전압강하에 맞게 적절한 저항값을 선정합니다.<br>[LED 직렬 저항 계산기](https://www.digikey.kr/ko/resources/conversion-calculators/conversion-calculator-led-series-resistor) / 대략 100 ~ 330Ω 박으면 됩니다.|
-|1/4W 전원 전압 측정 저항<br>9.1kΩ, 1.3kΩ|R23, R24|총 2개|-|LV 전압을 측정하는 전압 분배 저항입니다.<br>1/8 전압 분배 회로로, 각각 9.1k, 1.3k 저항을 사용해야 합니다.<br>STM32가 3.3V MCU이므로, 최대 26.4V까지 측정할 수 있습니다.|
-|2.54mm 헤더 핀|J2|1개|[엘레파츠](https://www.eleparts.co.kr/goods/view?no=4767) (₩150)|DEBUG 출력이 나오는 UART 헤더핀입니다.<br>3핀만 잘라서 쓰면 됩니다.|
-|STLink v2||1개|[알파마이크로](https://smartstore.naver.com/misoparts/products/5263743411) (₩2,490)|TMA-1에 펌웨어를 업로드하는데 사용되는 하드웨어 디버거입니다.|
-|UART to USB 컨버터||1개|[알파마이크로](https://smartstore.naver.com/misoparts/products/5832238977) (₩1,330)|TMA-1의 DEBUG UART 출력을 읽고, RTC를 동기화하는데 사용되는 컨버터입니다.|
+|PCB|-|1|[JLCPCB](https://jlcpcb.com/) ($18)|Price of 5 PCBs, which is MOQ.|
+|STM32F407VET6 DEV board|U1|1|[eBay](https://www.ebay.com/itm/192632387359) ($19.87)<br>[Aliexpress 1](https://ko.aliexpress.com/item/1005002761029797.html) ($12.96)<br>[Aliexpress 2](https://ko.aliexpress.com/item/4000311704641.html) ($12.06)||
+|2*40 2.54mm pin header socket|U1|2|[eBay](https://www.ebay.com/itm/223639906407) ($3.42)|This is for install STM32 dev board on the PCB instead of soldering.<br>Actually it needs 2*24 pins only, so cut it to fit the dev board.|
+|MP1584EN 3.3V DC-DC converter|U3|1|[eBay 1](https://www.ebay.com/itm/234848653579) ($9.99 / 10)<br>[eBay 2](https://www.ebay.com/itm/385792557193) ($3.53)<br>[Aliexpress 1](https://ko.aliexpress.com/item/32341006065.html) ($1.5)<br>[Aliexpress 2](https://ko.aliexpress.com/item/1005004374742315.html) ($3.55 / 5)|There are two types of the converter: adjustable and fixed output voltage.<br>We need 3.3V output. So, please purchase 3.3V fixed type or set the adjustable type to output 3.3V using DMM.|
+|MOLEX 5569-24A Main I/O connector|J1|1||You can use 5566-24A too.|
+|MOLEX 5557-24R Main I/O connector plug||1|||
+|MOLEX 5557-24R Main I/O connector plug terminal||30|||
+|5mm LED|D1-D6|6|-|Choose the color at your preference.|
+|1/4W LED series resistor|R1-R6|6|-|Supply voltage of D1-D6 LEDs is 3.3V.<br>Choose the proper resistance per LED color.<br>[LED Series Resistor Calculator](https://www.digikey.com/en/resources/conversion-calculators/conversion-calculator-led-series-resistor)<br>Approximately 100 ~ 330Ω will fit.|
+|1/4W power voltage measure resistor<br>9.1kΩ, 1.3kΩ|R23, R24|2|-|These are 1/8 voltage dividers to measure the LV voltage.<br>One 9.1k and one 1.3k resistor is needed.|
+|1*3 2.54mm pin header|J2|1||This is a UART header for DEBUG output.|
+|STLink v2||1|[eBay](https://www.ebay.com/itm/381374717427) ($3.85)<br>[Aliexpress](https://ko.aliexpress.com/item/32860702733.html) ($2.19)|This is a hardware debugger used to upload the firmware to the TMA-1.|
+|UART to USB converter||1|[eBay](https://www.ebay.com/itm/394202095590) $(2.25)<br>[Aliexpress](https://ko.aliexpress.com/item/32805174179.html) ($2.35)|This is used for reading DEBUG UART output and synchronizing RTC of the TMA-1.|
 
-MP1584EN 3.3V 컨버터는 장착 방향에 유의해야 합니다. 페이지 상단 완성품 이미지를 보고 방향을 잘 맞춰 가장 큰 정사각형 부품이 좌측 하단에 오도록 장착합니다.
+Refer to the image of the TMA-1 at the top of the guide and install MP1584EN 3.3V converter in the proper direction.
 
-STM32 개발보드 또한 SD카드 슬롯이 위쪽을 향하도록 장착합니다.
+STM32 Dev board should be installed in the direction of the SD card slot heads top.
 
 <br>
 
-## 2-2. TELEMETRY 영역
+## 2-2. TELEMETRY selction
 텔레메트리 실시간 무선 계측 기능을 사용하려면 장착해야 하는 부품 목록입니다.
 
 |부품명|번호|수량|가격 및 구매처|비고|
