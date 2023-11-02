@@ -59,7 +59,7 @@ This is a list of essential components to run the TMA-1.
 |:---:|:-:|:-:|:----|:-----:|
 |PCB|-|1|[JLCPCB](https://jlcpcb.com/) ($18)|Price of 5 PCBs, which is MOQ.|
 |STM32F407VET6 DEV board|U1|1|[eBay](https://www.ebay.com/itm/192632387359) ($19.87)<br>[Aliexpress 1](https://ko.aliexpress.com/item/1005002761029797.html) ($12.96)<br>[Aliexpress 2](https://ko.aliexpress.com/item/4000311704641.html) ($12.06)||
-|2*40 2.54mm pin header socket|U1|2|[eBay](https://www.ebay.com/itm/223639906407) ($3.42)|This is for install STM32 dev board on the PCB instead of soldering.<br>Actually it needs 2*24 pins only, so cut it to fit the dev board.|
+|2*40 2.54mm pin header socket|U1|2|[eBay](https://www.ebay.com/itm/223639906407) ($3.42)|This is for install STM32 dev board on the PCB without soldering.<br>Actually it needs 2*24 pins only, so cut it to fit the dev board.|
 |MP1584EN 3.3V DC-DC converter|U3|1|[eBay 1](https://www.ebay.com/itm/234848653579) ($9.99 / 10)<br>[eBay 2](https://www.ebay.com/itm/385792557193) ($3.53)<br>[Aliexpress 1](https://ko.aliexpress.com/item/32341006065.html) ($1.5)<br>[Aliexpress 2](https://ko.aliexpress.com/item/1005004374742315.html) ($3.55 / 5)|There are two types of the converter: adjustable and fixed output voltage.<br>We need 3.3V output. So, please purchase 3.3V fixed type or set the adjustable type to output 3.3V using DMM.|
 |MOLEX 5569-24A Main I/O connector|J1|1||You can use 5566-24A too.|
 |MOLEX 5557-24R Main I/O connector plug||1|||
@@ -77,24 +77,24 @@ STM32 Dev board should be installed in the direction of the SD card slot heads t
 
 <br>
 
-## 2-2. TELEMETRY selction
-텔레메트리 실시간 무선 계측 기능을 사용하려면 장착해야 하는 부품 목록입니다.
+## 2-2. TELEMETRY section
+This is a list of components to activate the telemetry feature.
 
-|부품명|번호|수량|가격 및 구매처|비고|
+|Component|PCB marking|Quantity|Product link|Notes|
 |:---:|:-:|:-:|:----|:-----:|
-|NodeMCU-32S Lua ESP32 개발보드|U2|1개|[엘레파츠](https://www.eleparts.co.kr/goods/view?no=12788080) (₩11,550)<br>[Aliexpress](https://ko.aliexpress.com/item/1005001636295529.html?gatewayAdapt=glo2kor) (₩6,100)|기왕 사는거 C타입으로 구매합시다.<br>알리에서는 `ESP32 CP2102 TYPE-C` 옵션을 선택해야 합니다.<br>PCB 모서리에 마운팅 홀이 없는 제품입니다.<br>ESP32-devkit 등 비슷한 제품이 많으니 주의합니다.|
-|1/4W 2.7kΩ I2C 풀업 저항|R41, R42|2개|-||
-|1열 40핀 핀헤더 소켓|U2|1~2개|[엘레파츠](https://www.eleparts.co.kr/goods/view?no=8942) (₩530)|ESP32를 PCB에 장착하는데 필요합니다.<br>개발보드가 38핀이므로 1개만 구매하여 잘라 써도 됩니다.|
-|EN 10uF 커패시터|C1|-|-|보드 장착 시 EN 버튼을 누르지 않고 업로드가 가능하게 해주는 커패시터입니다.|
+|NodeMCU-32S ESP32 Dev Board|U2|1|[eBay](https://www.ebay.com/itm/145157025095) ($5.32)<br>[Aliexpress](https://ko.aliexpress.com/item/1005001636295529.html) ($4.3)|Choose `Type C` in eBay and `ESP32 CP2102 TYPE-C` option in Aliexpress.<br>This is a product without mounting holes at the corner of the PCB. Watch out the similar products like ESP32-devkit.|
+|1/4W 2.7kΩ I2C pull-up resistor|R41, R42|2|-||
+|1*40 2.54mm pin header socket|U2|1~2||This is for install ESP32 dev board on the PCB without soldering.<br>Dev board has 38 pins, so you can cut one socket into 2 pieces.|
+|EN 10uF capacitor|C1|-|-|This is a capacitor for ESP32 firmware upload without pressing EN button.|
 
-ESP32 개발보드는 USB 단자가 위쪽을 향하도록 방향에 유의하여 장착합니다. `C1` 커패시터 또한 극성에 유의합니다.
+ESP32 Dev board must be installed in the direction of the USB port heads upward. Also, watch out for the polarity of the `C1` cap.
 
 <br>
 
-## 2-3. CAN 영역
-CAN 버스 트래픽 모니터링 기능을 사용하려면 장착해야 하는 부품 목록입니다.
+## 2-3. CAN section
+This is a list of components to activate the CAN bus traffic monitoring.
 
-|부품명|번호|수량|가격 및 구매처|비고|
+|Component|PCB marking|Quantity|Product link|Notes|
 |:---:|:-:|:-:|:----|:-----:|
 |SN65HVD230 CAN Transceiver 모듈|U8|1개|[알파마이크로](https://smartstore.naver.com/misoparts/products/5262031124) (₩1,380)<br>[Aliexpress](https://ko.aliexpress.com/item/1005005900120480.html) (₩2,500)|모듈 윗면과 아랫면의 핀 이름이 다른 경우가 있습니다.<br>IC칩이 있는 부분이 아래를 향하도록 장착하면 됩니다.<br>120Ω 종단 저항이 붙어 있으니 유의하여 사용합니다.<br>종단저항이 버스의 다른 곳에 이미 구성되어 있다면 인두로 제거합니다.|
 |CAN 버스 토글 스위치|SW1|1개|[엘레파츠](https://www.eleparts.co.kr/goods/view?no=2689929) (₩660)|데이터로거를 차량 CAN 버스에서 분리할 수 있도록 하는 스위치입니다.<br>트랜시버의 120Ω 종단 저항을 제거하지 않고 스위치를 끄면 CAN 버스에서 에러가 발생합니다.<br>사용하지 않을 경우, 각 열의 가운데와 아래쪽 핀을 합선시키면 됩니다.|
