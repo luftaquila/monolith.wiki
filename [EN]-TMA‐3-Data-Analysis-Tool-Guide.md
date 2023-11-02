@@ -2,6 +2,8 @@ This is a web client for analyzing data stored on the TMA-1 SD card.
 
 The service is provided at https://monolith.luftaquila.io/ and can parse binary logs to human-readable format and view graphs and a map.
 
+TMA-3 web application is not translated into English yet. But there are only a few Koreans that can easily translated by Chrome's Website Translator.
+
 <img src='https://github.com/luftaquila/monolith/assets/17094868/7734849b-b7c6-4fe3-9ab6-27e2969be806' width='700px'>
 
 <br>
