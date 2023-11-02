@@ -122,7 +122,7 @@ It recognizes LOW for 0V and HIGH for 1V or higher input. It can handle inputs u
 ## 1-7. Analog Signals
 TMA-1 records analog voltages using 4 AIN channels. Components in the PCB's ANALOG area are required for this function.
 
-The voltage is recorded by the STM32's 3.3V ADC through the voltage distribution circuit in the ANALOG area, allowing various analog voltages by properly setting the voltage distribution resistor values. For guidance on setting voltage distribution resistor values, refer to the [TMA‐1 DIY Guide](https://github.com/luftaquila/monolith/wiki/%5BEN%5D-TMA%E2%80%901-DIY-Guide).
+The voltage is recorded by the STM32's 3.3V ADC through the voltage divider circuit in the ANALOG area, allowing various analog voltages by properly setting the voltage divider resistor values. For guidance on setting voltage divider resistor values, refer to the [TMA‐1 DIY Guide](https://github.com/luftaquila/monolith/wiki/%5BEN%5D-TMA%E2%80%901-DIY-Guide).
 
 - Data is recorded every 100ms.
 - To activate this feature, you need to enable the *Datalogging - Sensors - Analog* option in the TMA-1 Configuration Tool.
@@ -138,9 +138,9 @@ Most wheel speed sensors output a square waveform using magnets, as shown below:
 
 ![Wheel Speed Sensor Waveform](https://github.com/luftaquila/monolith/assets/17094868/45ac56dc-e8fc-429e-ab6e-c0ee886a90a7)
 
-By properly setting the voltage distribution resistor in the PULSE area, you can define the voltage threshold that separates HIGH and LOW for the digital waveform.
+By properly setting the voltage divider resistor in the PULSE area, you can define the voltage threshold that separates HIGH and LOW for the digital waveform.
 
-Refer to the [TMA‐1 DIY Guide](https://github.com/luftaquila/monolith/wiki/%5BEN%5D-TMA%E2%80%901-DIY-Guide) to set the voltage distribution resistor based on your wheel speed sensor's specifications.
+Refer to the [TMA‐1 DIY Guide](https://github.com/luftaquila/monolith/wiki/%5BEN%5D-TMA%E2%80%901-DIY-Guide) to set the voltage divider resistor based on your wheel speed sensor's specifications.
 
 - Measurement is activated every 100ms.
 - If the time difference between rising edges exceeds 1 second, the timer is reloaded and precise timing cannot be measured.
