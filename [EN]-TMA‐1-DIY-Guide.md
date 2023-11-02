@@ -149,26 +149,26 @@ If you want to decide your own, use `reference voltage = 3.3 * R36 / (R35 + R36)
 
 <br>
 
-## 2-6. ACCELEROMETER 영역
-ADXL345 3축 가속도 모니터링 기능을 사용하려면 장착해야 하는 부품 목록입니다.
+## 2-6. ACCELEROMETER section
+This is a list of components to activate the ADXL345 3-axis acceleration monitoring.
 
-|부품명|번호|수량|가격 및 구매처|비고|
+|Component|PCB marking|Quantity|Product link|Notes|
 |:---:|:-:|:-:|:----|:-----:|
-|ADXL345 가속도 센서 모듈|U6|1개|[디바이스마트](https://www.devicemart.co.kr/goods/view?no=1279459) (₩2,200)<br>[엘레파츠](https://www.eleparts.co.kr/goods/view?no=3039995) (₩6,500)|길쭉하고 양쪽에 핀이 달린 모듈을 사야 합니다.<br>한쪽에만 6-8개의 핀이 있는 GY-291과 헷갈리지 않도록 주의합니다.|
-|1/4W 2.7kΩ I2C 풀업 저항|R39, R40|2개|-||
+|ADXL345 accelerometer module|U6|1개|[eBay](https://www.ebay.com/itm/403091466221) ($1.99)<br>[Aliexpress](https://ko.aliexpress.com/item/32914311980.html) ($1.5)|This is a long, both-sided 10 pins module.<br>Watch out not to confused with the GY-291, which as one-sided 6-8 pins.|
+|1/4W 2.7kΩ I2C pull-up resistors|R39, R40|2|-||
 
-가속도 센서는 기판에 적힌 핀 이름과 센서에 적힌 핀 이름이 일치하도록 방향에 유의하여 장착합니다.
+Install the accelerometer in the direction that the pin name silkscreens on the PCB match with the sensor's silkscreens.
 
 <br>
 
-## 2-7. GPS 영역
-NEO-6M/7M GPS 위치 정보 모니터링 기능을 사용하려면 장착해야 하는 부품 목록입니다.
+## 2-7. GPS section
+This is a list of components to activate the NEO-6/7M GPS monitoring.
 
-|부품명|번호|수량|가격 및 구매처|비고|
+|Component|PCB marking|Quantity|Product link|Notes|
 |:---:|:-:|:-:|:----|:-----:|
-|NEO-6M/7M GPS 모듈|U7|1개|[알파마이크로 NEO-6M](https://smartstore.naver.com/misoparts/products/5533550162) (₩3,500)<br>[디바이스마트 NEO-6M](https://www.devicemart.co.kr/goods/view?no=1321968) (₩5,000)<br>[디바이스마트 NEO-7M](https://www.devicemart.co.kr/goods/view?no=10895400) (₩13,000)|NEO-6M이나 NEO-7M이나 거의 차이가 없어 둘 다 사용 가능니다.<br>모듈 아랫면에 안테나가 부착된 제품은 사용할 수 없습니다.<br>기본 제공되는 외장 안테나는 사용하지 않습니다.|
-|SMA to UMCC 케이블|-|1개|[엘레파츠](https://www.eleparts.co.kr/goods/view?no=3821400) (₩6,600)|NEO-6/7M 모듈의 기본 안테나 대신 외장 안테나를 사용하기 위한 케이블입니다.|
-|외장 GPS 안테나|-|1개|[디바이스마트](https://www.devicemart.co.kr/goods/view?no=14870400) (₩8,800)|NEO-6/7M 모듈의 기본 안테나 대신 사용하는 외장 안테나입니다.|
+|NEO-6M/7M GPS Module|U7|1개|[eBay](https://www.ebay.com/itm/394159061487) ($3.41)<br>[Aliexpress](https://ko.aliexpress.com/item/4000552089963.html) ($2.05)|Both NEO-6M and NEO-7M are ok.<br>But you cannot use products that have antenna *attached* below the module.<br>The stock antenna provided with the module will not be used.|
+|SMA to UMCC cable|-|1개|[Adafruit](https://www.adafruit.com/product/851) ($3.95)|This is a cable to use standard GPS/GNSS antennas instead of the stock NEO-6/7M antennas.|
+|external GPS antenna|-|1개|[eBay](https://www.ebay.com/itm/182584625174) ($3.44)|This is a replacement of stock NEO-6/7M antenna.<br>You can use any GPS/GNSS antenna with SMA male connector.|
 
 <br>
 
