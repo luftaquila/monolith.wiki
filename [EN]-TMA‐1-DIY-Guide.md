@@ -65,8 +65,8 @@ This is a list of essential components to run the TMA-1.
 |MOLEX 5557-24R Main I/O connector plug||1|||
 |MOLEX 5557-24R Main I/O connector plug terminal||30|||
 |5mm LED|D1-D6|6|-|Choose the color at your preference.|
-|1/4W LED series resistor|R1-R6|6|-|Supply voltage of D1-D6 LEDs is 3.3V.<br>Choose the proper resistance per LED color.<br>[LED Series Resistor Calculator](https://www.digikey.com/en/resources/conversion-calculators/conversion-calculator-led-series-resistor)<br>Approximately 100 ~ 330Ω will fit.|
-|1/4W power voltage measure resistor<br>9.1kΩ, 1.3kΩ|R23, R24|2|-|These are 1/8 voltage dividers to measure the LV voltage.<br>One 9.1k and one 1.3k resistor is needed.|
+|1/4W LED series resistors|R1-R6|6|-|Supply voltage of D1-D6 LEDs is 3.3V.<br>Choose the proper resistance per LED color.<br>[LED Series Resistor Calculator](https://www.digikey.com/en/resources/conversion-calculators/conversion-calculator-led-series-resistor)<br>Approximately 100 ~ 330Ω will fit.|
+|1/4W power voltage measure resistors<br>9.1kΩ, 1.3kΩ|R23, R24|2|-|These are 1/8 voltage dividers to measure the LV voltage.<br>One 9.1k and one 1.3k resistor is needed.|
 |1*3 2.54mm pin header|J2|1||This is a UART header for DEBUG output.|
 |STLink v2||1|[eBay](https://www.ebay.com/itm/381374717427) ($3.85)<br>[Aliexpress](https://ko.aliexpress.com/item/32860702733.html) ($2.19)|This is a hardware debugger used to upload the firmware to the TMA-1.|
 |UART to USB converter||1|[eBay](https://www.ebay.com/itm/394202095590) $(2.25)<br>[Aliexpress](https://ko.aliexpress.com/item/32805174179.html) ($2.35)|This is used for reading DEBUG UART output and synchronizing RTC of the TMA-1.|
@@ -83,7 +83,7 @@ This is a list of components to activate the telemetry feature.
 |Component|PCB marking|Quantity|Product link|Notes|
 |:---:|:-:|:-:|:----|:-----:|
 |NodeMCU-32S ESP32 Dev Board|U2|1|[eBay](https://www.ebay.com/itm/145157025095) ($5.32)<br>[Aliexpress](https://ko.aliexpress.com/item/1005001636295529.html) ($4.3)|Choose `Type C` in eBay and `ESP32 CP2102 TYPE-C` option in Aliexpress.<br>This is a product without mounting holes at the corner of the PCB. Watch out the similar products like ESP32-devkit.|
-|1/4W 2.7kΩ I2C pull-up resistor|R41, R42|2|-||
+|1/4W 2.7kΩ I2C pull-up resistors|R41, R42|2|-||
 |1*40 2.54mm pin header socket|U2|1~2||This is for install ESP32 dev board on the PCB without soldering.<br>Dev board has 38 pins, so you can cut one socket into 2 pieces.|
 |EN 10uF capacitor|C1|-|-|This is a capacitor for ESP32 firmware upload without pressing EN button.|
 
@@ -96,58 +96,56 @@ This is a list of components to activate the CAN bus traffic monitoring.
 
 |Component|PCB marking|Quantity|Product link|Notes|
 |:---:|:-:|:-:|:----|:-----:|
-|SN65HVD230 CAN Transceiver 모듈|U8|1개|[알파마이크로](https://smartstore.naver.com/misoparts/products/5262031124) (₩1,380)<br>[Aliexpress](https://ko.aliexpress.com/item/1005005900120480.html) (₩2,500)|모듈 윗면과 아랫면의 핀 이름이 다른 경우가 있습니다.<br>IC칩이 있는 부분이 아래를 향하도록 장착하면 됩니다.<br>120Ω 종단 저항이 붙어 있으니 유의하여 사용합니다.<br>종단저항이 버스의 다른 곳에 이미 구성되어 있다면 인두로 제거합니다.|
-|CAN 버스 토글 스위치|SW1|1개|[엘레파츠](https://www.eleparts.co.kr/goods/view?no=2689929) (₩660)|데이터로거를 차량 CAN 버스에서 분리할 수 있도록 하는 스위치입니다.<br>트랜시버의 120Ω 종단 저항을 제거하지 않고 스위치를 끄면 CAN 버스에서 에러가 발생합니다.<br>사용하지 않을 경우, 각 열의 가운데와 아래쪽 핀을 합선시키면 됩니다.|
+|SN65HVD230 CAN Transceiver Module|U8|1|[eBay](https://www.ebay.com/itm/311976212040) ($2.71 / 2)<br>[Aliexpress](https://ko.aliexpress.com/item/1005001868558551.html) ($1.86)|Module must be installed in the direction of IC to face downward of the PCB.<br>Please be aware of the pre-installed 120Ω termination resistor. If there are already all termination resistors present on the bus, you must remove the module's one.|
+|CAN bus toggle switch|SW1|1개|[eBay](https://www.ebay.co.uk/itm/184680998969) ($5.7 / 3)<br>[Aliexpress](https://ko.aliexpress.com/item/1877637567.html) ($31.4 / 100)|This is a toggle switch to detach the TMA-1 from the CAN bus.<br>This is a small version of MTS-202, which is SMTS-202.<br>If you don't need this, short the middle and bottom pins of each column to skip it.|
 
-**CAN 트랜시버는 칩셋이 있는 쪽이 기판 아랫면을 향하도록 장착합니다.** 가끔 트랜시버 앞/뒷면 실크스크린이 잘못 인쇄된 경우가 있으니 유의하여 장착합니다.
-
-(페이지 상단 완성품 이미지의 트랜시버도 사진에 보이는 면의 실크스크린이 잘못 인쇄된 제품입니다.)
+The product image of TMA-1 has a CAN transceiver with the wrong silkscreen printed. Ignore the silkscreen text of the transceiver and focus on the chip direction.
 
 <br>
 
-## 2-4. DIGITAL 영역
-8채널 디지털 신호 모니터링 기능을 사용하려면 장착해야 하는 부품 목록입니다.
+## 2-4. DIGITAL section
+This is a list of components to activate the 8-channel digital signal monitoring.
 
-|부품명|번호|수량|가격 및 구매처|비고|
+|Component|PCB marking|Quantity|Product link|Notes|
 |:---:|:-:|:-:|:----|:-----:|
-|2N3904 범용 NPN 트랜지스터|Q1-Q8|8개|[디바이스마트](https://www.devicemart.co.kr/goods/view?no=1609) (₩50)<br>[엘레파츠](https://www.eleparts.co.kr/goods/view?no=72335) (₩40)|핀 피치가 1.27mm이 아니라 2.54mm인 Wide TO-92 풋프린트입니다.|
-|1/4W 1kΩ 입력전류제한 및 풀업 저항|R7-R22|16개|-||
+|2N3904 general purpose NPN TR|Q1-Q8|8||This is a Wide TO-92 footprint which has 2.54mm pin pitch, instead of 1.27mm of TO-92.|
+|1/4W 1kΩ current-limit and pull-up resistors|R7-R22|16|-||
 
 <br>
 
-## 2-5. ANALOG 영역
-4채널 아날로그 신호 모니터링 기능을 사용하려면 장착해야 하는 부품 목록입니다.
+## 2-5. ANALOG section
+This is a list of components to activate the 4-channel analog signal monitoring.
 
-|부품명|번호|수량|가격 및 구매처|비고|
+|Component|PCB marking|Quantity|Product link|Notes|
 |:---:|:-:|:-:|:----|:-----:|
-|1/4W 전압 분배 저항|R25-R32|8개|-|직접 자신의 차량에 맞게 저항값을 계산하여 장착합니다.|
+|1/4W voltage divide resistors|R25-R32|8|-|Calculate your own resistor values.|
 
-STM32의 ADC 최대 입력 전압은 3.3V입니다. 입력할 신호의 전압에 따라 적절한 저항값을 선정하세요.
+Maximum input voltage of the STM32's ADC is 3.3V. Set the proper resistance to divide the input signal voltage level.
 
-5V 아날로그 신호를 입력하는 경우 홀수 번호 저항에 470Ω, 짝수 번호 저항에 910Ω을 사용하면 됩니다.
+If you are using 5V analog signal, set 470Ω on the odd number marked resistors and 910Ω on the even number marked resistors.
 
-다른 전압을 사용하는 경우, 최대 전압이 3.3V가 되도록 저항값을 계산합니다.
+If you are using somewhat else voltage, set the divide resistors that makes max voltage to 3.3V.
 
-`입력 저항 * (짝수 번호 저항값) / (홀수 번호 저항값 + 짝수 번호 저항값) = 3.3` 이 되도록 하면 됩니다.
+You can decide it by `Max input voltage * (even number resistor value) / (odd number resistor value + even number resistor value) = 3.3`.
 
 <br>
 
-## 2-5. PULSE 영역
-4채널 휠 스피드 모니터링(디지털 파형 주기 측정) 기능을 사용하려면 장착해야 하는 부품 목록입니다.
+## 2-5. PULSE section
+This is a list of components to activate the 4-channel wheel speed sensor(digital pulse period) monitoring.
 
-|부품명|번호|수량|가격 및 구매처|비고|
+|Component|PCB marking|Quantity|Product link|Notes|
 |:---:|:-:|:-:|:----|:-----:|
-|LM393P/LM393N 비교기(DIP-8)|U4, U5|2개|[엘레파츠](https://www.eleparts.co.kr/goods/view?no=9650188) (₩230)<br>[디바이스마트](https://www.devicemart.co.kr/goods/view?no=1058886) (₩550)|8핀 스루홀(DIP-8) 풋프린트입니다.|
-|1/4W 레퍼런스 전압 분배 저항|R35, R36|2개|-|LM393 비교기의 -단자에 입력되는 레퍼런스 전압 분배기입니다.<br>각자 입력할 신호의 구분 전압에 맞게 계산하여 사용합니다.|
-|1/4W 1kΩ 풀업 저항|R33-R38|4개|-||
+|LM393P/N Comparator(DIP-8)|U4, U5|2||Note that this component has a 8-pin through-hole(DIP-8) footprint.|
+|1/4W reference voltage divide resistors|R35, R36|2|-|This resistors set the reference voltage to LM393 comparator's - pole.<br>Calculate your own values refers to your sensor's reference voltage.|
+|1/4W 1kΩ pull-up resistors|R33-R38|4|-||
 
-다양한 전압의 펄스를 0V / 3.3V로 만들어 STM32가 측정할 수 있도록 하는 비교기 회로입니다.
+This is a comparator circuit that can make various voltage pulse signals to 0V / 3.3V for STM32.
 
-HIGH / LOW를 구분하는 기준 전압을 `R35`와 `R36`으로 전압 분배하여 비교기의 -입력에 사용합니다.
+The reference voltage for LM393 that distinguishes the HIGH / LOW is set by `R35` and `R36`.
 
-기준 전압을 1V~1.1V로 하려는 경우 R35에 680Ω, R36에 330Ω 저항을 사용합니다.
+If you want to set the reference voltage to 1V~1.1V, set R35 to 680Ω and R36 to 330Ω.
 
-직접 기준 전압을 설정하려는 경우 `기준 전압 = 3.3 * R36 / (R35 + R36)` 입니다.
+If you want to decide your own, use `reference voltage = 3.3 * R36 / (R35 + R36)`.
 
 <br>
 
