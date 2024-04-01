@@ -55,7 +55,7 @@ TMA-1 기판에 사용되는 부품 목록입니다.
 |항목|판매처|가격|배송비|계|링크|
 |:--:|:---:|:--:|:---|:---:|:---:| 
 |PCB|JLCPCB|$11.00<br>₩10,000|$6.98 (E-express)<br>₩4,000|$18 (약 ₩24,000)<br>₩14,000|[JLCPCB](https://jlcpcb.com/)<br>[하라는코딩은안하고](https://smartstore.naver.com/luftaquila/products/9276108157)|
-|STM32F407 개발보드|Aliexpress|₩16,500|₩0|₩16,500|[Aliexpress](https://ko.aliexpress.com/item/4000311704641.html?gatewayAdapt=glo2kor)|
+|STM32F407 개발보드|Aliexpress 코인 샵|₩11,500|₩0|₩11,500|[Aliexpress](https://aliexpress.com/item/1005001579853052.html?sourceType=620)|
 |여러 부품|엘레파츠|₩25,000|₩2,700|₩27,700|[엘레파츠 BOM 리스트](https://www.eleparts.co.kr/bom/share?pj_seq=E3L8J7VG6&hseq=XYUE4BI3)|
 |여러 부품|디바이스마트|₩14,740|₩2,700|₩17,440|[가속도 센서 1개](https://www.devicemart.co.kr/goods/view?no=1279459)<br>[GPS 안테나 1개](https://www.devicemart.co.kr/goods/view?no=14870400)<br>[메인 커넥터 1개](https://www.devicemart.co.kr/goods/view?no=26951)<br>[커넥터 플러그 1개](https://www.devicemart.co.kr/goods/view?no=22713)<br>[커넥터 터미널 30개](https://www.devicemart.co.kr/goods/view?no=3938)|
 |여러 부품|알파마이크로|₩9,280|₩3,000|₩12,280|[DC-DC 컨버터](https://smartstore.naver.com/misoparts/products/5356716694)<br>[CAN 트랜시버](https://smartstore.naver.com/misoparts/products/5262031124)<br>[GPS 모듈](https://smartstore.naver.com/misoparts/products/5533550162)<br>[STLink v2](https://smartstore.naver.com/misoparts/products/5263743411)<br>[UART to USB 컨버터](https://smartstore.naver.com/misoparts/products/5832238977)|
@@ -71,7 +71,7 @@ TMA-1을 구성하는 필수 부품 목록입니다.
 |부품명|번호|수량|가격 및 구매처|비고|
 |:---:|:-:|:-:|:----|:-----:|
 |PCB|-|1개|[JLCPCB](https://jlcpcb.com/) ($18 / 약 ₩24,000)<br>[하라는코딩은안하고](https://smartstore.naver.com/luftaquila/products/9276108157) (₩14,000)|JLCPCB는 5장, 스마트스토어는 1장 가격입니다.<br>스마트스토어는 개발자가 직접 판매하는 상품입니다.|
-|STM32F407VET6 개발보드|U1|1개|[디바이스마트](https://www.devicemart.co.kr/goods/view?no=1326905) (₩40,700)<br>[Aliexpress 1](https://ko.aliexpress.com/item/1005002761029797.html?gatewayAdapt=glo2kor) (₩18,000)<br>[Aliexpress 2](https://ko.aliexpress.com/item/4000311704641.html?gatewayAdapt=glo2kor) (₩16,500)|Aliexpress 2번은 신규 가입 할인 시 ₩11,300<br>국내와 해외 가격차가 2배가 넘으니 해외에서 미리 사 둡시다.|
+|STM32F407VET6 개발보드|U1|1개|[디바이스마트](https://www.devicemart.co.kr/goods/view?no=1326905) (₩40,700)<br>[Aliexpress](https://aliexpress.com/item/1005001579853052.html?sourceType=620) (₩13,500)|Aliexpress 링크는 코인 샵 링크입니다. 카트에 담지 않고 "바로 구매"를 누르면 18%의 추가 할인이 적용되어 약 11,500원 정도에 구매 가능합니다.<br>국내와 해외 가격차가 2배가 넘으니 해외에서 미리 구매해 둡시다.|
 |2열 80핀 핀헤더 소켓|U1|2개|[엘레파츠](https://www.eleparts.co.kr/goods/view?no=8948) (₩950)|STM32 개발보드를 PCB에 장착하는데 필요합니다.<br>실제로는 2*24핀만 필요하니 잘라서 사용하세요|
 |MP1584EN 3.3V DC-DC 컨버터|U3|1개|[엘레파츠](https://www.eleparts.co.kr/goods/view?no=4105031) (₩4,200)<br>[디바이스마트](https://www.devicemart.co.kr/goods/view?no=1321132) (₩2,200)<br>[알파마이크로](https://smartstore.naver.com/misoparts/products/5356716694) (₩580)<br>[Aliexpress](https://ko.aliexpress.com/item/1005003880292594.html?gatewayAdapt=glo2kor) (₩700)|⚠️디바이스마트와 알파마이크로 제품은 3.3V 고정이 아닌 가변 타입입니다.⚠️<br>출력 전압을 3.3V로 맞추지 않으면 보드가 파손됩니다.<br>미리 모듈에 전원 공급하고 가변저항 돌려 보면서 출력 전압을 3.3V로 맞춰 놓아야 합니다.|
 |MOLEX 5569-24A Main I/O 커넥터|J1|1개|[디바이스마트](https://www.devicemart.co.kr/goods/view?no=26951) (₩1,500)|[5566-24A](https://www.devicemart.co.kr/goods/view?no=358)를 사용해도 됩니다.|
