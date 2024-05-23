@@ -23,6 +23,8 @@ TMA-1을 제작하려면 먼저 기판이 있어야 합니다. TMA-1의 회로�
 <br>
 
 ## 기판 둘러보기
+![image](https://raw.githubusercontent.com/wiki/luftaquila/monolith/main/kicad/TMA-1.svg)
+
 ![image](https://github.com/luftaquila/monolith/assets/17094868/12549aa7-956e-427c-8acb-b95493dd59a4)
 
 ![image](https://github.com/luftaquila/monolith/assets/17094868/062e846b-619e-4b5e-a784-63690c4cd73f)
