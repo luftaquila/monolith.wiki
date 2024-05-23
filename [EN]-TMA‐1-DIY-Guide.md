@@ -18,7 +18,9 @@ These sites support online order placement by uploading the gerber file. Just ch
 
 <br>
 
-## Overview of the PCB
+## Overview
+![image](https://raw.githubusercontent.com/wiki/luftaquila/monolith/main/kicad/TMA-1.svg)
+
 ![image](https://github.com/luftaquila/monolith/assets/17094868/12549aa7-956e-427c-8acb-b95493dd59a4)
 
 ![image](https://github.com/luftaquila/monolith/assets/17094868/062e846b-619e-4b5e-a784-63690c4cd73f)
