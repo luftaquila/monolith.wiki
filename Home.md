@@ -1,6 +1,6 @@
 모노리스의 사용 가이드입니다.
 
-사용하면서 문제가 있거나 궁금한 내용은 [Discussions](https://github.com/luftaquila/monolith/discussions) 탭에 Q&A로 올리면 됩니다.
+사용하면서 문제나 궁금한 내용이 있다면 자작자동차포럼의 [데이터 분석](https://dnf.luftaquila.io/c/analytics/10) 카테고리에 `question` 태그를 달아 올려주세요.
 
  1. [TMA‐1 기능 및 사용 가이드](https://github.com/luftaquila/monolith/wiki/TMA%E2%80%901-%EA%B8%B0%EB%8A%A5-%EB%B0%8F-%EC%82%AC%EC%9A%A9-%EA%B0%80%EC%9D%B4%EB%93%9C)
  2. [TMA‐1 DIY 가이드](https://github.com/luftaquila/monolith/wiki/TMA%E2%80%901-DIY-%EA%B0%80%EC%9D%B4%EB%93%9C)
